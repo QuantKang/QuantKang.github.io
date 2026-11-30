@@ -1,4 +1,4 @@
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------- | -------: | ------: | --------------: | ------------: | ------------: |
-| [ACE 주주환원가치주액티브](/447430-vs-292190/) | <span style="color: tomato">13.7<small>%</small></span> | 17.9<small>%</small> | 0.76 | -24.6<small>%</small> | -5.2<small>%</small> |
-| KODEX KRX300 | <span style="color: tomato">25.2<small>%</small></span> | 35.6<small>%</small> | 0.71 | -50.3<small>%</small> | -8.2<small>%</small> |
+| [ACE 주주환원가치주액티브](/447430-vs-292190/) | <span style="color: tomato">14.1<small>%</small></span> | 18.0<small>%</small> | 0.79 | -24.6<small>%</small> | -5.3<small>%</small> |
+| KODEX KRX300 | <span style="color: tomato">26.9<small>%</small></span> | 35.7<small>%</small> | 0.75 | -50.3<small>%</small> | -8.3<small>%</small> |
