@@ -17,7 +17,7 @@ categories:
 
 
 ## 최근 글 50건
-### [커버드콜은 정말 편안한 투자였을까? (KODEX 200타겟위클리커버드콜의 사례)](https://kongdori.tistory.com/869) <sup style="font-weight: normal; font-size: 0.7em;">2026-11-29 · 주식투자</sup>
+### [KODEX 200타겟위클리커버드콜, 정말 편안한 투자였을까?](https://kongdori.tistory.com/869) <sup style="font-weight: normal; font-size: 0.7em;">2026-11-29 · 주식투자</sup>
 커버드콜 장기 투자를 권하는 콘텐츠가 한결같이 이야기하는 내용이 있습니다. 커버드콜은 기초자산보다 장기 수익률이 낮은 경향이 있지만, 매달 분배금을 받을 수 있고, 자산을 직접 매도하는 데 신경 쓰지 않아도 되기에 심리적으로 편안하다는 것입니다.
 
 ### [커버드콜 대신 기초자산 장기 투자 권유가 수익률만 본다는 오해](https://kongdori.tistory.com/868) <sup style="font-weight: normal; font-size: 0.7em;">2026-11-20 · 주식투자</sup>
