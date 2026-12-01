@@ -5,7 +5,7 @@ excerpt: KOSDAQ 부동산 업종 종목별 시가총액 비중입니다. 종목�
 header:
   overlay_color: "#800000"
   show_overlay_excerpt: false
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
 ---
 
 
@@ -18,6 +18,6 @@ last_modified_at: 2026-11-30
 | :------- | ------: | ------: | ------: | -------: |
 | 부방 | 24.1 | 0.3 | - | 45.6<small>%</small> |
 | 디티씨 | 12.9 | 0.3 | - | 45.6<small>%</small> |
-| 신라섬유 | 142.7 | 0.7 | - | 8.8<small>%</small> |
+| 신라섬유 | 139.7 | 0.7 | - | 8.8<small>%</small> |
 
 {% include commons/footnotes.md %}

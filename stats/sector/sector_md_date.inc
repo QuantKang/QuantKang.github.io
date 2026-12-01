@@ -1,1 +1,1 @@
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-01
