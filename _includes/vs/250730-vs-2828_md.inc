@@ -1,4 +1,4 @@
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------- | -------: | ------: | --------------: | ------------: | ------------: |
-| [RISE 차이나HSCEI(H)](/250730-vs-2828/) | <span style="color: tomato">12.0<small>%</small></span> | 25.3<small>%</small> | 0.48 | -24.4<small>%</small> | -9.2<small>%</small> |
-| 2828.HK | <span style="color: tomato">12.4<small>%</small></span> | 25.6<small>%</small> | 0.48 | -22.4<small>%</small> | -8.7<small>%</small> |
+| [RISE 차이나HSCEI(H)](/250730-vs-2828/) | <span style="color: tomato">11.4<small>%</small></span> | 25.2<small>%</small> | 0.45 | -24.4<small>%</small> | -9.2<small>%</small> |
+| 2828.HK | <span style="color: tomato">12.1<small>%</small></span> | 25.6<small>%</small> | 0.47 | -22.4<small>%</small> | -8.7<small>%</small> |
