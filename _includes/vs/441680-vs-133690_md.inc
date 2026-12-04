@@ -1,4 +1,4 @@
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------- | -------: | ------: | --------------: | ------------: | ------------: |
-| [TIGER 미국나스닥100커버드콜(합성)](/441680-vs-133690/) | <span style="color: tomato">10.8<small>%</small></span> | 15.2<small>%</small> | 0.71 | -21.2<small>%</small> | -4.0<small>%</small> |
-| TIGER 미국나스닥100 | <span style="color: tomato">21.3<small>%</small></span> | 20.6<small>%</small> | 1.04 | -25.9<small>%</small> | -4.4<small>%</small> |
+| [TIGER 미국나스닥100커버드콜(합성)](/441680-vs-133690/) | <span style="color: tomato">10.2<small>%</small></span> | 15.3<small>%</small> | 0.67 | -21.2<small>%</small> | -4.1<small>%</small> |
+| TIGER 미국나스닥100 | <span style="color: tomato">20.8<small>%</small></span> | 20.6<small>%</small> | 1.01 | -25.9<small>%</small> | -4.4<small>%</small> |

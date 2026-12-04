@@ -1,4 +1,4 @@
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------- | -------: | ------: | --------------: | ------------: | ------------: |
-| [TSLY](/tsly-vs-tsla/) | <span style="color: tomato">10.9<small>%</small></span> | 45.5<small>%</small> | 0.24 | -49.5<small>%</small> | -19.7<small>%</small> |
+| [TSLY](/tsly-vs-tsla/) | <span style="color: tomato">10.6<small>%</small></span> | 45.5<small>%</small> | 0.23 | -49.5<small>%</small> | -19.7<small>%</small> |
 | TSLA | <span style="color: tomato">23.2<small>%</small></span> | 58.1<small>%</small> | 0.40 | -53.8<small>%</small> | -21.8<small>%</small> |
