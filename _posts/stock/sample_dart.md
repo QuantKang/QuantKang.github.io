@@ -1,7 +1,7 @@
 | **종목** |      |**보고서명** |
 | :------- | :--- |:----------- |
-| [SK하이닉스](/000660/#dart) | | [조회공시요구(풍문또는보도)에대한답변(부인)              ](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800674){:target="_blank"} |
-| [비에이치아이](/083650/#dart) | | [[기재정정]단일판매ㆍ공급계약체결(자율공시)              ](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900673){:target="_blank"} |
-| [기아](/000270/#dart) | | [최대주주등소유주식변동신고서              ](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800688){:target="_blank"} |
-| [한컴](/030520/#dart) | | [주식등의대량보유상황보고서(일반)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000329){:target="_blank"} |
-| [지역난방공사](/071320/#dart) | | [주주명부폐쇄기간또는기준일설정              ](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800654){:target="_blank"} |
+| [KB금융](/105560/#dart) | | [주요사항보고서(상각형조건부자본증권발행결정)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000652){:target="_blank"} |
+| [지아이이노베이션](/358570/#dart) | | [투자판단관련주요경영사항(임상시험계획변경승인신청)              (건강한 성인 및 암 생존자를 대상으로 한 GI102와 GIB7 병용요법의 노화 관련 생체지표를 평가하기 위한 호주 제2a상 임상시험 (GIANTS1) 변경승인 신청)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900853){:target="_blank"} |
+| [로보티즈](/108490/#dart) | | [임원ㆍ주요주주특정증권등소유상황보고서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000656){:target="_blank"} |
+| [F&F](/383220/#dart) | | [풍문또는보도에대한해명(미확정)              ](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800860){:target="_blank"} |
+| [삼성전자](/005930/#dart) | | [주식등의대량보유상황보고서(일반)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000637){:target="_blank"} |
