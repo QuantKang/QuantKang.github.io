@@ -79,7 +79,7 @@ BIL<sub>STD</sub>는 표준편차를 맞춘[^fn_vs_weighting] 경우이고, BIL<
 | CSHI | <span style="color: tomato">5.3<small>%</small></span> | 1.3<small>%</small> | 4.00 | -1.7<small>%</small> | -0.0<small>%</small> |
 | BIL | <span style="color: tomato">4.3<small>%</small></span> | 0.3<small>%</small> | 14.94 | -0.3<small>%</small> | -0.0<small>%</small> |
 | BIL<sub>STD</sub> <small>(455%)</small> | <span style="color: tomato">21.2<small>%</small></span> | 1.3<small>%</small> | 16.12 | -1.4<small>%</small> | -0.0<small>%</small> |
-| BIL<sub>MDD</sub> <small>(553%)</small> | <span style="color: tomato">26.4<small>%</small></span> | 1.6<small>%</small> | 16.46 | -1.7<small>%</small> | -0.0<small>%</small> |
+| BIL<sub>MDD</sub> <small>(553%)</small> | <span style="color: tomato">26.4<small>%</small></span> | 1.6<small>%</small> | 16.47 | -1.7<small>%</small> | -0.0<small>%</small> |
 
 
 
