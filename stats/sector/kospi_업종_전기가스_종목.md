@@ -5,7 +5,7 @@ excerpt: KOSPI 전기가스 업종 종목별 시가총액 비중입니다. 종�
 header:
   overlay_color: "#800000"
   show_overlay_excerpt: false
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 
@@ -17,14 +17,14 @@ last_modified_at: 2026-12-08
 | **종목** | **PER** | **PBR** | **DIV** | **비중** |
 | :------- | ------: | ------: | ------: | -------: |
 | [한국전력](/015760/) | 2.0 | 0.4 | 5.8<small>%</small> | 76.3<small>%</small> |
-| [한국가스공사](/036460/) | 25.0 | 0.3 | 3.1<small>%</small> | 12.3<small>%</small> |
+| [한국가스공사](/036460/) | 25.1 | 0.3 | 3.1<small>%</small> | 12.3<small>%</small> |
 | SGC에너지 | - | 0.7 | 4.0<small>%</small> | 3.4<small>%</small> |
-| [지역난방공사](/071320/) | 2.4 | 0.3 | 9.1<small>%</small> | 3.1<small>%</small> |
-| 삼천리 | 4.7 | 0.3 | 2.0<small>%</small> | 1.8<small>%</small> |
-| 서울가스 | 7.6 | 0.2 | 4.6<small>%</small> | 1.0<small>%</small> |
+| [지역난방공사](/071320/) | 2.4 | 0.3 | 9.0<small>%</small> | 3.1<small>%</small> |
+| 삼천리 | 5.0 | 0.3 | 1.9<small>%</small> | 1.8<small>%</small> |
+| 서울가스 | 7.7 | 0.2 | 4.5<small>%</small> | 1.0<small>%</small> |
 | 대성에너지 | 7.4 | 0.5 | 3.7<small>%</small> | 0.7<small>%</small> |
-| 한진중공업홀딩스 | 2.0 | 0.3 | 2.6<small>%</small> | 0.5<small>%</small> |
-| 경동도시가스 | 4.0 | 0.3 | 3.9<small>%</small> | 0.5<small>%</small> |
+| 한진중공업홀딩스 | 2.1 | 0.3 | 2.6<small>%</small> | 0.5<small>%</small> |
+| 경동도시가스 | 4.1 | 0.3 | 3.9<small>%</small> | 0.5<small>%</small> |
 | 인천도시가스 | 5.8 | 0.5 | 5.1<small>%</small> | 0.4<small>%</small> |
 
 {% include commons/footnotes.md %}
