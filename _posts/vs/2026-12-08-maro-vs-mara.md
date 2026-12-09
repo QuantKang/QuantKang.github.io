@@ -1,7 +1,7 @@
 ---
 layout: single
 title: MARO vs MARA Holdings Inc (MARA)
-excerpt: MARO의 최근 1년 11개월 CAGR은 -57.3%로 MARA Holdings Inc (MARA)의 -54.6%보다 -2.7% 낮았습니다.
+excerpt: MARO의 최근 1년 11개월 CAGR은 -57.3%로 MARA Holdings Inc (MARA)의 -54.5%보다 -2.8% 낮았습니다.
 header:
   overlay_color: "#333"
   show_overlay_excerpt: false
@@ -34,18 +34,18 @@ MARO의 수익률이 MARA보다 지속적으로 우세하면 상승하고, 반�
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------------ | ------: | -----------: | -------: | ------: | -------: |
 | MARO | <span style="color: cornflowerblue">-57.3<small>%</small></span> | 68.7<small>%</small> | -0.83 | -83.4<small>%</small> | -47.7<small>%</small> |
-| MARA | <span style="color: cornflowerblue">-54.6<small>%</small></span> | 85.0<small>%</small> | -0.64 | -80.8<small>%</small> | -46.4<small>%</small> |
+| MARA | <span style="color: cornflowerblue">-54.5<small>%</small></span> | 85.0<small>%</small> | -0.64 | -80.7<small>%</small> | -46.4<small>%</small> |
 
 <!-- more -->
 
 
 성과를 분석하는 전통적인 방법인 수익률과 위험도[^fn_vs_risk]를 살펴봅니다.
 
-**수익률 지표 (CAGR):** MARO의 CAGR은 -57.3%로 MARA의 -54.6%보다 -2.7% 낮았습니다. (낮은 수익률)[^fn_vs_comp]
+**수익률 지표 (CAGR):** MARO의 CAGR은 -57.3%로 MARA의 -54.5%보다 -2.8% 낮았습니다. (낮은 수익률)[^fn_vs_comp]
 
 **위험도 지표 (표준편차):** MARO의 표준편차는 68.7%로 MARA의 85.0%보다 -16.3% 낮았습니다. (낮은 위험도)
 
-**위험도 지표 (MDD):** MARO의 83.4%의 MDD는 MARA의 80.8%보다 2.6% 높았습니다. (높은 위험도)
+**위험도 지표 (MDD):** MARO의 83.4%의 MDD는 MARA의 80.7%보다 2.6% 높았습니다. (높은 위험도)
 
 
 
@@ -56,7 +56,7 @@ MARO의 수익률이 MARA보다 지속적으로 우세하면 상승하고, 반�
 
 **위험도 지표 (표준편차):** 표준편차를 동일한 값으로 맞추기 위해서는 85.0% / 68.7% = 81% 비중으로 투자하면 됩니다.[^fn_vs_sharpe]
 
-**위험도 지표 (MDD):** MDD를 동일한 값으로 맞추기 위해서는 80.8% / 83.4% = 103% 비중으로 투자하면 됩니다.
+**위험도 지표 (MDD):** MDD를 동일한 값으로 맞추기 위해서는 80.7% / 83.4% = 103% 비중으로 투자하면 됩니다.
 
 
 {% include /commons/ads/adsense.html %}
@@ -77,7 +77,7 @@ MARA<sub>STD</sub>는 표준편차를 맞춘[^fn_vs_weighting] 경우이고, MAR
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------------ | ------: | -----------: | -------: | ------: | -------: |
 | MARO | <span style="color: cornflowerblue">-57.3<small>%</small></span> | 68.7<small>%</small> | -0.83 | -83.4<small>%</small> | -47.7<small>%</small> |
-| MARA | <span style="color: cornflowerblue">-54.6<small>%</small></span> | 85.0<small>%</small> | -0.64 | -80.8<small>%</small> | -46.4<small>%</small> |
+| MARA | <span style="color: cornflowerblue">-54.5<small>%</small></span> | 85.0<small>%</small> | -0.64 | -80.7<small>%</small> | -46.4<small>%</small> |
 | MARA<sub>STD</sub> <small>(81%)</small> | <span style="color: cornflowerblue">-44.1<small>%</small></span> | 68.7<small>%</small> | -0.64 | -70.5<small>%</small> | -37.1<small>%</small> |
 | MARA<sub>MDD</sub> <small>(103%)</small> | <span style="color: cornflowerblue">-56.2<small>%</small></span> | 87.8<small>%</small> | -0.64 | -82.2<small>%</small> | -47.9<small>%</small> |
 
@@ -87,7 +87,7 @@ MARA<sub>STD</sub>는 표준편차를 맞춘[^fn_vs_weighting] 경우이고, MAR
 
 **위험도 지표 (표준편차):** 81% 투자 비중으로 표준편차를 비슷한 수준으로 맞추면, CAGR은 -44.1%로 MARO의 -57.3%보다 13.2% 높았습니다. (높은 수익률)
 
-**위험도 지표 (MDD):** 103% 투자 비중으로 하여 MDD를 비슷한 수준으로 맞추면, CAGR은 -56.2%로 MARO의 -57.3%보다 1.0% 높았습니다. (높은 수익률)
+**위험도 지표 (MDD):** 103% 투자 비중으로 하여 MDD를 비슷한 수준으로 맞추면, CAGR은 -56.2%로 MARO의 -57.3%보다 1.1% 높았습니다. (높은 수익률)
 
 
 
@@ -99,7 +99,7 @@ MARA<sub>STD</sub>는 표준편차를 맞춘[^fn_vs_weighting] 경우이고, MAR
 
 지난 1년 11개월간 거치식으로 투자했다고 가정합니다.
 
-MARA의 투자 비중을 조절하여 표준편차나 MDD를 동일하게 맞추면, CAGR이 평균 -50.2%인 포트폴리오를 만들 수 있습니다.
+MARA의 투자 비중을 조절하여 표준편차나 MDD를 동일하게 맞추면, CAGR이 평균 -50.1%인 포트폴리오를 만들 수 있습니다.
 이 포트폴리오는 MARO의 -57.3%보다 7.1% 높았습니다.
 
 ### MARO &lt; MARA
