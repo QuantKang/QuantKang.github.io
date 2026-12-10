@@ -5,7 +5,7 @@ excerpt: KOSDAQ 음식료담배 업종 종목별 시가총액 비중입니다. �
 header:
   overlay_color: "#800000"
   show_overlay_excerpt: false
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 
@@ -28,41 +28,41 @@ last_modified_at: 2026-12-09
 | 엠에스씨 | 4.5 | 0.6 | 2.2<small>%</small> | 3.2<small>%</small> |
 | 팜스토리 | 4.1 | 0.4 | 8.9<small>%</small> | 3.1<small>%</small> |
 | 진로발효 | 8.8 | 1.2 | 7.7<small>%</small> | 2.9<small>%</small> |
-| 우리손에프앤지 | 4.2 | 0.3 | 10.2<small>%</small> | 2.7<small>%</small> |
-| 한일사료 | 12.7 | 0.5 | 3.6<small>%</small> | 2.4<small>%</small> |
+| 우리손에프앤지 | 4.2 | 0.3 | 10.3<small>%</small> | 2.7<small>%</small> |
+| 한일사료 | 12.7 | 0.5 | 3.7<small>%</small> | 2.4<small>%</small> |
 | 풍국주정 | 8.3 | 0.5 | 3.0<small>%</small> | 2.3<small>%</small> |
-| 에이치피오 | 9.2 | 0.5 | 3.8<small>%</small> | 2.2<small>%</small> |
-| 창해에탄올 | 5.4 | 0.5 | 6.4<small>%</small> | 2.2<small>%</small> |
+| 에이치피오 | 9.1 | 0.5 | 3.8<small>%</small> | 2.2<small>%</small> |
+| 창해에탄올 | 5.4 | 0.5 | 6.3<small>%</small> | 2.2<small>%</small> |
 | 정다운 | 11.2 | 0.5 | 9.6<small>%</small> | 1.9<small>%</small> |
-| 아미코젠 | - | 0.7 | - | 1.8<small>%</small> |
+| 아미코젠 | - | 0.8 | - | 1.8<small>%</small> |
 | 국순당 | 8.8 | 0.2 | 2.3<small>%</small> | 1.6<small>%</small> |
 | 푸드웰 | 5.7 | 0.6 | 2.6<small>%</small> | 1.6<small>%</small> |
-| 대주산업 | 6.7 | 0.4 | 2.9<small>%</small> | 1.5<small>%</small> |
-| 동우팜투테이블 | 1.7 | 0.2 | 2.6<small>%</small> | 1.4<small>%</small> |
-| 에르코스 | - | 1.2 | 1.6<small>%</small> | 1.4<small>%</small> |
+| 대주산업 | 6.8 | 0.4 | 2.8<small>%</small> | 1.5<small>%</small> |
+| 동우팜투테이블 | 1.8 | 0.2 | 2.6<small>%</small> | 1.4<small>%</small> |
+| 에르코스 | - | 1.2 | 1.5<small>%</small> | 1.4<small>%</small> |
 | 삼진식품 | 6.1 | 1.1 | - | 1.3<small>%</small> |
 | 셀로맥스사이언스 | 12.5 | 0.8 | 5.6<small>%</small> | 1.2<small>%</small> |
-| 흥국에프엔비 | 5.5 | 0.4 | 11.7<small>%</small> | 1.2<small>%</small> |
+| 흥국에프엔비 | 5.6 | 0.5 | 11.5<small>%</small> | 1.2<small>%</small> |
 | 우리바이오 | - | 0.1 | 3.1<small>%</small> | 1.1<small>%</small> |
 | 미래생명자원 | - | 0.7 | - | 1.1<small>%</small> |
-| 케이씨피드 | 3.5 | 0.5 | 7.2<small>%</small> | 1.0<small>%</small> |
+| 케이씨피드 | 3.5 | 0.5 | 7.1<small>%</small> | 1.0<small>%</small> |
 | 한울앤제주 | - | 0.6 | - | 0.9<small>%</small> |
 | 뉴트리 | - | 0.3 | - | 0.9<small>%</small> |
 | 체리부로 | 1.2 | 0.3 | - | 0.8<small>%</small> |
-| 네오크레마 | 8.0 | 0.3 | 2.7<small>%</small> | 0.8<small>%</small> |
+| 네오크레마 | 7.8 | 0.3 | 2.7<small>%</small> | 0.8<small>%</small> |
 | 에이치엘사이언스 | - | 0.4 | - | 0.8<small>%</small> |
-| 팜스빌 | 8.7 | 0.4 | 6.1<small>%</small> | 0.7<small>%</small> |
+| 팜스빌 | 8.4 | 0.4 | 6.3<small>%</small> | 0.7<small>%</small> |
 | 우양 | 9.6 | 0.5 | - | 0.7<small>%</small> |
 | 뉴온 | - | 0.1 | - | 0.7<small>%</small> |
-| 마니커에프앤지 | 12.6 | 0.3 | - | 0.7<small>%</small> |
+| 마니커에프앤지 | 12.5 | 0.3 | - | 0.7<small>%</small> |
 | 오에스피 | - | 0.4 | - | 0.6<small>%</small> |
 | 한국맥널티 | - | 0.8 | - | 0.6<small>%</small> |
 | 바이오포트 | - | 0.6 | - | 0.6<small>%</small> |
 | 우듬지팜 | - | 0.5 | - | 0.6<small>%</small> |
 | 비피도 | - | 0.5 | - | 0.6<small>%</small> |
-| 휴럼 | 8.6 | 0.2 | 32.2<small>%</small> | 0.6<small>%</small> |
-| 인산가 | 35.3 | 0.3 | 3.3<small>%</small> | 0.6<small>%</small> |
+| 휴럼 | 8.7 | 0.2 | 31.6<small>%</small> | 0.6<small>%</small> |
+| 인산가 | 35.1 | 0.3 | 3.4<small>%</small> | 0.6<small>%</small> |
 | 프롬바이오 | - | 0.3 | - | 0.4<small>%</small> |
-| 한탑 | 10.0 | 0.4 | - | 0.4<small>%</small> |
+| 한탑 | 9.2 | 0.4 | - | 0.4<small>%</small> |
 
 {% include commons/footnotes.md %}

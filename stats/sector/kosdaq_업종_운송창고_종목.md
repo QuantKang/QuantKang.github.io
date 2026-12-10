@@ -5,7 +5,7 @@ excerpt: KOSDAQ 운송창고 업종 종목별 시가총액 비중입니다. 종�
 header:
   overlay_color: "#800000"
   show_overlay_excerpt: false
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 
@@ -19,6 +19,6 @@ last_modified_at: 2026-12-09
 | 유성티엔에스 | 2.1 | 0.2 | - | 39.7<small>%</small> |
 | 선광 | 3.4 | 0.3 | 2.1<small>%</small> | 35.1<small>%</small> |
 | 태웅로직스 | - | 0.3 | 6.3<small>%</small> | 19.4<small>%</small> |
-| 삼일 | 22.4 | 0.3 | 2.9<small>%</small> | 5.7<small>%</small> |
+| 삼일 | 22.2 | 0.3 | 2.9<small>%</small> | 5.7<small>%</small> |
 
 {% include commons/footnotes.md %}
