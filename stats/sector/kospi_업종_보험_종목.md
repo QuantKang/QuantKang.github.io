@@ -5,7 +5,7 @@ excerpt: KOSPI 보험 업종 종목별 시가총액 비중입니다. 종목별�
 header:
   overlay_color: "#800000"
   show_overlay_excerpt: false
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 
@@ -16,19 +16,19 @@ last_modified_at: 2026-12-08
 
 | **종목** | **PER** | **PBR** | **DIV** | **비중** |
 | :------- | ------: | ------: | ------: | -------: |
-| [삼성생명](/032830/) | 21.5 | 0.8 | 1.9<small>%</small> | 51.0<small>%</small> |
-| [삼성화재](/000810/) | 12.1 | 1.1 | 3.4<small>%</small> | 22.9<small>%</small> |
-| [DB손해보험](/005830/) | 6.0 | 1.0 | 4.3<small>%</small> | 9.0<small>%</small> |
+| [삼성생명](/032830/) | 21.7 | 0.8 | 1.9<small>%</small> | 51.0<small>%</small> |
+| [삼성화재](/000810/) | 12.0 | 1.1 | 3.4<small>%</small> | 22.9<small>%</small> |
+| [DB손해보험](/005830/) | 5.9 | 1.0 | 4.3<small>%</small> | 9.0<small>%</small> |
 | [한화생명](/088350/) | 5.8 | 0.2 | - | 3.7<small>%</small> |
 | [현대해상](/001450/) | 3.0 | 0.6 | - | 3.3<small>%</small> |
 | 미래에셋생명 | 21.9 | 1.2 | - | 2.6<small>%</small> |
 | 서울보증보험 | 10.4 | 0.5 | 7.2<small>%</small> | 2.3<small>%</small> |
-| 코리안리 | 8.0 | 0.6 | 4.5<small>%</small> | 2.0<small>%</small> |
+| 코리안리 | 8.1 | 0.6 | 4.4<small>%</small> | 2.0<small>%</small> |
 | 동양생명 | - | - | - | 1.0<small>%</small> |
 | 삼성화재우 | - | - | 5.2<small>%</small> | 1.0<small>%</small> |
 | 한화손해보험 | 3.7 | 0.4 | - | 0.7<small>%</small> |
-| 롯데손해보험 | 16.9 | 1.4 | - | 0.5<small>%</small> |
-| 흥국화재 | 1.5 | 0.2 | - | 0.2<small>%</small> |
+| 롯데손해보험 | 16.8 | 1.3 | - | 0.5<small>%</small> |
+| 흥국화재 | 1.6 | 0.2 | - | 0.2<small>%</small> |
 | 흥국화재우 | - | - | - | 0.0<small>%</small> |
 
 {% include commons/footnotes.md %}
