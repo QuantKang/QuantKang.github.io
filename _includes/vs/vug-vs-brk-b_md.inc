@@ -1,4 +1,4 @@
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------- | -------: | ------: | --------------: | ------------: | ------------: |
-| [VUG](/vug-vs-brk-b/) | <span style="color: tomato">11.6<small>%</small></span> | 20.0<small>%</small> | 0.58 | -50.7<small>%</small> | -7.0<small>%</small> |
-| BRK-B | <span style="color: tomato">10.4<small>%</small></span> | 20.6<small>%</small> | 0.50 | -53.9<small>%</small> | -9.9<small>%</small> |
+| [VUG](/vug-vs-brk-b/) | <span style="color: tomato">11.4<small>%</small></span> | 20.0<small>%</small> | 0.57 | -50.7<small>%</small> | -7.0<small>%</small> |
+| BRK-B | <span style="color: tomato">10.3<small>%</small></span> | 20.6<small>%</small> | 0.50 | -53.9<small>%</small> | -9.9<small>%</small> |

@@ -1,4 +1,4 @@
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------- | -------: | ------: | --------------: | ------------: | ------------: |
-| [BALI](/bali-vs-jepi/) | <span style="color: tomato">17.8<small>%</small></span> | 13.1<small>%</small> | 1.36 | -16.6<small>%</small> | -1.7<small>%</small> |
-| JEPI | <span style="color: tomato">10.1<small>%</small></span> | 10.4<small>%</small> | 0.97 | -13.3<small>%</small> | -1.6<small>%</small> |
+| [BALI](/bali-vs-jepi/) | <span style="color: tomato">16.8<small>%</small></span> | 13.2<small>%</small> | 1.27 | -16.6<small>%</small> | -1.7<small>%</small> |
+| JEPI | <span style="color: tomato">9.3<small>%</small></span> | 10.5<small>%</small> | 0.88 | -13.3<small>%</small> | -1.6<small>%</small> |
