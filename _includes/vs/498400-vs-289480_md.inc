@@ -1,4 +1,4 @@
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------- | -------: | ------: | --------------: | ------------: | ------------: |
-| [KODEX 200타겟위클리커버드콜](/498400-vs-289480/) | <span style="color: tomato">45.9<small>%</small></span> | 44.4<small>%</small> | 1.04 | -49.6<small>%</small> | -9.4<small>%</small> |
-| TIGER 200커버드콜 | <span style="color: tomato">27.5<small>%</small></span> | 30.6<small>%</small> | 0.90 | -26.4<small>%</small> | -2.9<small>%</small> |
+| [KODEX 200타겟위클리커버드콜](/498400-vs-289480/) | <span style="color: tomato">41.6<small>%</small></span> | 44.5<small>%</small> | 0.93 | -49.6<small>%</small> | -9.5<small>%</small> |
+| TIGER 200커버드콜 | <span style="color: tomato">24.6<small>%</small></span> | 30.8<small>%</small> | 0.80 | -26.4<small>%</small> | -2.9<small>%</small> |
