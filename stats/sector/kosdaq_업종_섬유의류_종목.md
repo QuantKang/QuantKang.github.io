@@ -5,7 +5,7 @@ excerpt: KOSDAQ 섬유의류 업종 종목별 시가총액 비중입니다. 종�
 header:
   overlay_color: "#800000"
   show_overlay_excerpt: false
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 
@@ -17,26 +17,26 @@ last_modified_at: 2026-12-10
 | **종목** | **PER** | **PBR** | **DIV** | **비중** |
 | :------- | ------: | ------: | ------: | -------: |
 | 코데즈컴바인 | 21.0 | 1.3 | - | 12.0<small>%</small> |
-| 나인앤컴퍼니 | 11.3 | 1.0 | 2.1<small>%</small> | 11.6<small>%</small> |
-| 기도산업 | 1.4 | 0.4 | 16.9<small>%</small> | 10.0<small>%</small> |
-| 더네이쳐홀딩스 | 12.0 | 0.2 | 8.8<small>%</small> | 8.9<small>%</small> |
-| 블랙야크아이앤씨 | - | 2.2 | 9.8<small>%</small> | 6.5<small>%</small> |
-| 크리스에프앤씨 | 4.4 | 0.2 | 11.8<small>%</small> | 6.3<small>%</small> |
+| 나인앤컴퍼니 | 11.2 | 1.0 | 2.2<small>%</small> | 11.6<small>%</small> |
+| 기도산업 | 1.4 | 0.4 | 17.4<small>%</small> | 10.0<small>%</small> |
+| 더네이쳐홀딩스 | 11.5 | 0.2 | 9.3<small>%</small> | 8.9<small>%</small> |
+| 블랙야크아이앤씨 | - | 2.3 | 9.5<small>%</small> | 6.5<small>%</small> |
+| 크리스에프앤씨 | 4.3 | 0.1 | 12.0<small>%</small> | 6.3<small>%</small> |
 | 좋은사람들 | - | 0.7 | - | 5.3<small>%</small> |
 | 셀바이오휴먼텍 | 5.5 | 0.9 | - | 5.1<small>%</small> |
-| 노브랜드 | 8.3 | 0.3 | - | 4.3<small>%</small> |
+| 노브랜드 | 8.2 | 0.3 | - | 4.3<small>%</small> |
 | 케이엠 | 9.4 | 0.3 | 1.6<small>%</small> | 4.0<small>%</small> |
-| 그리티 | 6.3 | 0.3 | 7.6<small>%</small> | 3.3<small>%</small> |
+| 그리티 | 6.2 | 0.3 | 7.8<small>%</small> | 3.3<small>%</small> |
 | 뉴키즈온 | - | 0.6 | - | 2.9<small>%</small> |
 | 웰크론 | - | 0.7 | 1.9<small>%</small> | 2.7<small>%</small> |
 | GH신소재 | - | 0.3 | - | 2.4<small>%</small> |
 | 배럴 | 5.1 | 0.6 | 2.6<small>%</small> | 2.3<small>%</small> |
-| 씨싸이트 | - | 1.0 | - | 2.2<small>%</small> |
-| 아즈텍WB | 21.0 | 0.2 | - | 2.0<small>%</small> |
+| 씨싸이트 | - | 1.1 | - | 2.2<small>%</small> |
+| 아즈텍WB | 21.4 | 0.2 | - | 2.0<small>%</small> |
 | 지엔코 | - | 0.3 | - | 1.9<small>%</small> |
 | 에스티오 | - | 0.9 | - | 1.7<small>%</small> |
 | 에스제이그룹 | - | 0.2 | - | 1.5<small>%</small> |
-| 패션플랫폼 | 5.5 | 0.2 | - | 1.4<small>%</small> |
+| 패션플랫폼 | 5.6 | 0.2 | - | 1.4<small>%</small> |
 | 원풍물산 | - | - | - | 1.0<small>%</small> |
 | 형지I&C | - | 0.1 | - | 0.6<small>%</small> |
 
