@@ -1,4 +1,4 @@
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------- | -------: | ------: | --------------: | ------------: | ------------: |
-| [KIWOOM 미국S&P500(H)](/449780-vs-143850/) | <span style="color: tomato">15.2<small>%</small></span> | 16.2<small>%</small> | 0.94 | -20.9<small>%</small> | -2.2<small>%</small> |
-| TIGER 미국S&P500선물(H) | <span style="color: tomato">12.4<small>%</small></span> | 16.0<small>%</small> | 0.77 | -21.0<small>%</small> | -2.4<small>%</small> |
+| [KIWOOM 미국S&P500(H)](/449780-vs-143850/) | <span style="color: tomato">15.5<small>%</small></span> | 16.2<small>%</small> | 0.95 | -20.9<small>%</small> | -2.2<small>%</small> |
+| TIGER 미국S&P500선물(H) | <span style="color: tomato">12.6<small>%</small></span> | 16.0<small>%</small> | 0.79 | -21.0<small>%</small> | -2.4<small>%</small> |
