@@ -5,7 +5,7 @@ excerpt: KOSDAQ 금융 업종 종목별 시가총액 비중입니다. 종목별�
 header:
   overlay_color: "#800000"
   show_overlay_excerpt: false
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 
@@ -16,46 +16,46 @@ last_modified_at: 2026-12-14
 
 | **종목** | **PER** | **PBR** | **DIV** | **비중** |
 | :------- | ------: | ------: | ------: | -------: |
-| [에코프로](/086520/) | - | 5.0 | 0.2<small>%</small> | 55.9<small>%</small> |
-| [하림지주](/003380/) | 5.4 | 0.4 | 0.9<small>%</small> | 6.0<small>%</small> |
-| [미래에셋벤처투자](/100790/) | 34.5 | 2.8 | - | 3.9<small>%</small> |
-| [NHN KCP](/060250/) | 12.9 | 2.0 | 1.6<small>%</small> | 2.9<small>%</small> |
-| [인카금융서비스](/211050/) | 7.2 | 2.4 | 3.5<small>%</small> | 2.7<small>%</small> |
+| [에코프로](/086520/) | - | 4.9 | 0.2<small>%</small> | 55.9<small>%</small> |
+| [하림지주](/003380/) | 5.0 | 0.4 | 1.0<small>%</small> | 6.0<small>%</small> |
+| [미래에셋벤처투자](/100790/) | 38.3 | 3.1 | - | 3.9<small>%</small> |
+| [NHN KCP](/060250/) | 12.3 | 1.9 | 1.7<small>%</small> | 2.9<small>%</small> |
+| [인카금융서비스](/211050/) | 6.8 | 2.3 | 3.7<small>%</small> | 2.7<small>%</small> |
 | [우리기술투자](/041190/) | 2.8 | 0.4 | - | 2.5<small>%</small> |
-| 아주IB투자 | 55.9 | 1.8 | 1.8<small>%</small> | 2.0<small>%</small> |
-| LS증권 | 15.7 | 0.4 | 8.6<small>%</small> | 1.8<small>%</small> |
-| 글로벌텍스프리 | 12.8 | 3.2 | - | 1.7<small>%</small> |
+| 아주IB투자 | 59.3 | 1.9 | 1.7<small>%</small> | 2.0<small>%</small> |
+| LS증권 | 15.0 | 0.4 | 9.0<small>%</small> | 1.8<small>%</small> |
+| 글로벌텍스프리 | 12.4 | 3.1 | - | 1.7<small>%</small> |
 | GRT | - | - | - | 1.4<small>%</small> |
-| 헥토파이낸셜 | 32.2 | 1.8 | 1.0<small>%</small> | 1.4<small>%</small> |
-| 한국캐피탈 | 2.5 | 0.3 | 5.5<small>%</small> | 1.1<small>%</small> |
-| 비츠로테크 | 36.3 | 0.9 | 0.7<small>%</small> | 1.1<small>%</small> |
-| DSC인베스트먼트 | 10.5 | 1.4 | 0.6<small>%</small> | 1.1<small>%</small> |
+| 헥토파이낸셜 | 31.9 | 1.8 | 1.0<small>%</small> | 1.4<small>%</small> |
+| 한국캐피탈 | 2.6 | 0.3 | 5.4<small>%</small> | 1.1<small>%</small> |
+| 비츠로테크 | 36.4 | 0.9 | 0.7<small>%</small> | 1.1<small>%</small> |
+| DSC인베스트먼트 | 10.3 | 1.4 | 0.6<small>%</small> | 1.1<small>%</small> |
 | 해성산업 | - | 0.3 | 4.0<small>%</small> | 0.9<small>%</small> |
 | 푸른저축은행 | 5.9 | 0.4 | 7.7<small>%</small> | 0.8<small>%</small> |
-| 유비쿼스홀딩스 | 7.2 | 0.6 | 2.7<small>%</small> | 0.8<small>%</small> |
-| 나우IB | 15.1 | 0.8 | 0.6<small>%</small> | 0.7<small>%</small> |
+| 유비쿼스홀딩스 | 6.9 | 0.5 | 2.8<small>%</small> | 0.8<small>%</small> |
+| 나우IB | 16.0 | 0.9 | 0.6<small>%</small> | 0.7<small>%</small> |
 | SV인베스트먼트 | - | 2.3 | 0.7<small>%</small> | 0.6<small>%</small> |
 | 에이티넘인베스트 | 3.2 | 0.4 | 8.0<small>%</small> | 0.5<small>%</small> |
-| LB인베스트먼트 | 7.3 | 0.7 | 5.0<small>%</small> | 0.5<small>%</small> |
-| 컴퍼니케이 | 11.8 | 1.1 | 2.9<small>%</small> | 0.5<small>%</small> |
-| 스톤브릿지벤처스 | 8.7 | 1.0 | 5.4<small>%</small> | 0.4<small>%</small> |
-| SBI인베스트먼트 | 4.8 | 0.3 | - | 0.4<small>%</small> |
+| LB인베스트먼트 | 7.3 | 0.7 | 5.1<small>%</small> | 0.5<small>%</small> |
+| 컴퍼니케이 | 11.6 | 1.0 | 3.0<small>%</small> | 0.5<small>%</small> |
+| 스톤브릿지벤처스 | 7.7 | 0.9 | 6.2<small>%</small> | 0.4<small>%</small> |
+| SBI인베스트먼트 | 4.5 | 0.3 | - | 0.4<small>%</small> |
 | 테라뷰 | - | - | - | 0.4<small>%</small> |
 | 로스웰 | - | - | - | 0.4<small>%</small> |
 | APS | - | 0.3 | - | 0.3<small>%</small> |
 | 오가닉티코스메틱 | - | - | - | 0.3<small>%</small> |
-| 한패스 | 4.1 | 0.8 | - | 0.3<small>%</small> |
-| 대성창투 | 106.8 | 0.3 | - | 0.3<small>%</small> |
-| 린드먼아시아 | 10.5 | 0.5 | 10.1<small>%</small> | 0.2<small>%</small> |
-| HB인베스트먼트 | 7.1 | 0.5 | 7.5<small>%</small> | 0.2<small>%</small> |
+| 한패스 | 4.5 | 0.9 | - | 0.3<small>%</small> |
+| 대성창투 | 107.5 | 0.3 | - | 0.3<small>%</small> |
+| 린드먼아시아 | 11.1 | 0.5 | 9.5<small>%</small> | 0.2<small>%</small> |
+| HB인베스트먼트 | 7.0 | 0.5 | 7.6<small>%</small> | 0.2<small>%</small> |
 | TS인베스트먼트 | 4.8 | 0.4 | 1.8<small>%</small> | 0.2<small>%</small> |
-| 코리아에셋투자증권 | 6.5 | 0.4 | 9.2<small>%</small> | 0.2<small>%</small> |
+| 코리아에셋투자증권 | 6.4 | 0.4 | 9.3<small>%</small> | 0.2<small>%</small> |
 | 크리스탈신소재 | - | - | - | 0.2<small>%</small> |
 | 큐캐피탈 | 9.7 | 0.2 | - | 0.2<small>%</small> |
-| 캡스톤파트너스 | 13.1 | 0.9 | 1.4<small>%</small> | 0.2<small>%</small> |
+| 캡스톤파트너스 | 12.9 | 0.9 | 1.4<small>%</small> | 0.2<small>%</small> |
 | 글로벌에스엠 | - | - | - | 0.1<small>%</small> |
 | 메이슨캐피탈 | - | 0.3 | - | 0.1<small>%</small> |
-| GMI벤처 | 4.3 | 0.3 | - | 0.1<small>%</small> |
+| GMI벤처 | 4.4 | 0.3 | - | 0.1<small>%</small> |
 | 컬러레이 | - | - | - | 0.1<small>%</small> |
 | 딥커머스 | - | - | - | 0.1<small>%</small> |
 | 윙입푸드 | - | - | - | 0.1<small>%</small> |
@@ -126,7 +126,7 @@ last_modified_at: 2026-12-14
 | 에스케이증권제11호스팩 | - | - | - | 0.0<small>%</small> |
 | 비엔케이제3호스팩 | - | - | - | 0.0<small>%</small> |
 | 키움제10호스팩 | - | - | - | 0.0<small>%</small> |
-| 해성산업1우 | - | - | 4.2<small>%</small> | 0.0<small>%</small> |
+| 해성산업1우 | - | - | 4.1<small>%</small> | 0.0<small>%</small> |
 | 엘에스스팩1호 | - | - | - | 0.0<small>%</small> |
 | 교보15호스팩 | - | - | - | 0.0<small>%</small> |
 | 하나33호스팩 | - | - | - | 0.0<small>%</small> |

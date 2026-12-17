@@ -1,7 +1,7 @@
 | **종목** |      |**보고서명** |
 | :------- | :--- |:----------- |
-| [DL](/000210/#dart) | | [주주명부폐쇄기간또는기준일설정              ](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800802){:target="_blank"} |
-| [하나마이크론](/067310/#dart) | | [주주명부폐쇄기간또는기준일설정              ](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900773){:target="_blank"} |
-| [강원랜드](/035250/#dart) | | [기업설명회(IR)개최(안내공시)              ](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800817){:target="_blank"} |
-| [NH투자증권](/005940/#dart) | | [주주명부폐쇄기간또는기준일설정              ](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214800781){:target="_blank"} |
-| [웹젠](/069080/#dart) | | [기타경영사항(자율공시)              (배당기준일 안내)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214900765){:target="_blank"} |
+| [미래에셋증권](/006800/#dart) | | [[기재정정]일괄신고추가서류(파생결합증권-주가연계증권)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000486){:target="_blank"} |
+| [효성티앤씨](/298020/#dart) | | [유상증자결정(종속회사의주요경영사항)              ](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800595){:target="_blank"} |
+| [동서](/026960/#dart) | | [최대주주등소유주식변동신고서              ](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800632){:target="_blank"} |
+| [HS효성첨단소재](/298050/#dart) | | [주식등의대량보유상황보고서(일반)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000460){:target="_blank"} |
+| [대한항공](/003490/#dart) | | [최대주주등소유주식변동신고서              ](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800591){:target="_blank"} |

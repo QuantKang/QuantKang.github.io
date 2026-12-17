@@ -5,7 +5,7 @@ excerpt: KOSPI 음식료담배 업종 종목별 시가총액 비중입니다. �
 header:
   overlay_color: "#800000"
   show_overlay_excerpt: false
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-17
 ---
 
 
@@ -16,51 +16,51 @@ last_modified_at: 2026-12-14
 
 | **종목** | **PER** | **PBR** | **DIV** | **비중** |
 | :------- | ------: | ------: | ------: | -------: |
-| [KT&G](/033780/) | 16.3 | 1.9 | 3.6<small>%</small> | 36.7<small>%</small> |
-| [삼양식품](/003230/) | 23.4 | 7.3 | 0.4<small>%</small> | 21.1<small>%</small> |
-| [오리온](/271560/) | 12.2 | 1.2 | 3.0<small>%</small> | 10.2<small>%</small> |
-| [CJ제일제당](/097950/) | - | 0.4 | 3.2<small>%</small> | 5.7<small>%</small> |
-| [농심](/004370/) | 12.1 | 0.7 | 1.7<small>%</small> | 5.4<small>%</small> |
-| [오뚜기](/007310/) | 15.4 | 0.5 | 2.9<small>%</small> | 2.7<small>%</small> |
-| [롯데웰푸드](/280360/) | 18.3 | 0.6 | 2.2<small>%</small> | 2.4<small>%</small> |
-| [하이트진로](/000080/) | 28.4 | 1.1 | 4.1<small>%</small> | 2.2<small>%</small> |
-| [롯데칠성](/005300/) | 22.8 | 0.7 | 3.2<small>%</small> | 1.8<small>%</small> |
-| 빙그레 | 13.4 | 1.0 | 3.9<small>%</small> | 1.6<small>%</small> |
-| [대상](/001680/) | - | 0.6 | 5.0<small>%</small> | 1.2<small>%</small> |
+| [KT&G](/033780/) | 15.7 | 1.8 | 3.7<small>%</small> | 36.7<small>%</small> |
+| [삼양식품](/003230/) | 22.3 | 7.0 | 0.4<small>%</small> | 21.1<small>%</small> |
+| [오리온](/271560/) | 12.0 | 1.2 | 3.0<small>%</small> | 10.2<small>%</small> |
+| [CJ제일제당](/097950/) | - | 0.4 | 3.3<small>%</small> | 5.7<small>%</small> |
+| [농심](/004370/) | 11.7 | 0.7 | 1.7<small>%</small> | 5.4<small>%</small> |
+| [오뚜기](/007310/) | 15.1 | 0.5 | 2.9<small>%</small> | 2.7<small>%</small> |
+| [롯데웰푸드](/280360/) | 17.6 | 0.6 | 2.3<small>%</small> | 2.4<small>%</small> |
+| [하이트진로](/000080/) | 27.4 | 1.0 | 4.3<small>%</small> | 2.2<small>%</small> |
+| [롯데칠성](/005300/) | 21.6 | 0.7 | 3.3<small>%</small> | 1.8<small>%</small> |
+| 빙그레 | 13.0 | 1.0 | 4.0<small>%</small> | 1.6<small>%</small> |
+| [대상](/001680/) | - | 0.5 | 5.3<small>%</small> | 1.2<small>%</small> |
 | 삼양사 | - | 0.3 | 4.0<small>%</small> | 1.0<small>%</small> |
-| 풀무원 | 94.8 | 0.9 | 1.3<small>%</small> | 0.7<small>%</small> |
-| 삼립 | 23.3 | 0.7 | 2.5<small>%</small> | 0.7<small>%</small> |
+| 풀무원 | 97.4 | 1.0 | 1.2<small>%</small> | 0.7<small>%</small> |
+| 삼립 | 24.3 | 0.7 | 2.4<small>%</small> | 0.7<small>%</small> |
 | 사조대림 | - | 0.3 | 1.0<small>%</small> | 0.6<small>%</small> |
 | 사조산업 | - | 0.4 | 0.5<small>%</small> | 0.5<small>%</small> |
-| 선진 | 1.6 | 0.3 | 2.4<small>%</small> | 0.5<small>%</small> |
-| 남양유업 | 48.3 | 0.4 | 3.3<small>%</small> | 0.5<small>%</small> |
+| 선진 | 1.6 | 0.3 | 2.5<small>%</small> | 0.5<small>%</small> |
+| 남양유업 | 49.5 | 0.4 | 3.2<small>%</small> | 0.5<small>%</small> |
 | 대한제당 | - | 0.6 | 4.2<small>%</small> | 0.5<small>%</small> |
 | 무학 | 3.8 | 0.3 | 7.8<small>%</small> | 0.4<small>%</small> |
-| 대한제분 | - | 0.2 | 3.7<small>%</small> | 0.4<small>%</small> |
-| CJ제일제당 우 | - | - | 5.8<small>%</small> | 0.3<small>%</small> |
+| 대한제분 | - | 0.2 | 3.9<small>%</small> | 0.4<small>%</small> |
+| CJ제일제당 우 | - | - | 5.9<small>%</small> | 0.3<small>%</small> |
 | 사조씨푸드 | - | 0.8 | 0.5<small>%</small> | 0.3<small>%</small> |
-| 해태제과식품 | 5.2 | 0.4 | 5.4<small>%</small> | 0.3<small>%</small> |
+| 해태제과식품 | 5.3 | 0.4 | 5.4<small>%</small> | 0.3<small>%</small> |
 | 샘표식품 | 5.3 | 0.4 | 0.9<small>%</small> | 0.2<small>%</small> |
-| 크라운제과 | 7.1 | 0.4 | 4.1<small>%</small> | 0.2<small>%</small> |
+| 크라운제과 | 7.3 | 0.4 | 4.0<small>%</small> | 0.2<small>%</small> |
 | 사조동아원 | - | 0.7 | - | 0.2<small>%</small> |
 | 팜스코 | 1.9 | 0.4 | 2.2<small>%</small> | 0.2<small>%</small> |
 | 조흥 | 10.5 | 0.6 | 4.2<small>%</small> | 0.2<small>%</small> |
 | 사조오양 | 7.2 | 0.3 | 1.2<small>%</small> | 0.2<small>%</small> |
-| CJ씨푸드 | 22.9 | 0.7 | - | 0.1<small>%</small> |
-| 남양유업우 | - | - | 5.5<small>%</small> | 0.1<small>%</small> |
+| CJ씨푸드 | 22.5 | 0.7 | - | 0.1<small>%</small> |
+| 남양유업우 | - | - | 5.6<small>%</small> | 0.1<small>%</small> |
 | 고려산업 | 4.5 | 0.4 | 2.3<small>%</small> | 0.1<small>%</small> |
 | 롯데칠성우 | - | - | 5.3<small>%</small> | 0.1<small>%</small> |
-| 우성 | 3.8 | 0.2 | 6.9<small>%</small> | 0.1<small>%</small> |
-| 서울식품 | - | 1.9 | - | 0.1<small>%</small> |
+| 우성 | 3.8 | 0.2 | 6.8<small>%</small> | 0.1<small>%</small> |
+| 서울식품 | - | 1.8 | - | 0.1<small>%</small> |
 | 마니커 | - | 0.8 | - | 0.1<small>%</small> |
-| 보해양조 | 10.2 | 0.4 | - | 0.1<small>%</small> |
-| 한성기업 | 127.8 | 0.3 | - | 0.1<small>%</small> |
-| MH에탄올 | - | 0.4 | 13.3<small>%</small> | 0.1<small>%</small> |
-| 대상우 | - | - | 6.1<small>%</small> | 0.0<small>%</small> |
-| 하이트진로2우B | - | - | 6.1<small>%</small> | 0.0<small>%</small> |
+| 보해양조 | 10.0 | 0.4 | - | 0.1<small>%</small> |
+| 한성기업 | 124.5 | 0.3 | - | 0.1<small>%</small> |
+| MH에탄올 | - | 0.4 | 13.1<small>%</small> | 0.1<small>%</small> |
+| 대상우 | - | - | 6.2<small>%</small> | 0.0<small>%</small> |
+| 하이트진로2우B | - | - | 6.2<small>%</small> | 0.0<small>%</small> |
 | 대한제당우 | - | - | 5.8<small>%</small> | 0.0<small>%</small> |
-| 삼양사우 | - | - | 5.9<small>%</small> | 0.0<small>%</small> |
-| 크라운제과우 | - | - | 4.0<small>%</small> | 0.0<small>%</small> |
+| 삼양사우 | - | - | 6.0<small>%</small> | 0.0<small>%</small> |
+| 크라운제과우 | - | - | 3.6<small>%</small> | 0.0<small>%</small> |
 | CJ씨푸드1우 | - | - | - | 0.0<small>%</small> |
 | 서울식품우 | - | - | - | 0.0<small>%</small> |
 
