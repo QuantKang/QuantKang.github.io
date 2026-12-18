@@ -1,4 +1,4 @@
 | **종목** | **배율** | **CAGR** | **<small>변동성비용</small>** | **<small>금융비용</small>** | **<small>전체비용</small>** |
 | :------- | -------: | ------: | --------------: | ------------: | ------------: |
-| RISE 2차전지TOP10 | | <span style="color: cornflowerblue">-10.9<small>%</small></span> | - | - | - |
-| [RISE 2차전지TOP10인버스(합성)](/465350/) | -1<small>x</small> | <span style="color: cornflowerblue">-27.0<small>%</small></span> | 33.6<small>%</small> | 2.0<small>%</small> | 35.0<small>%</small> |
+| RISE 2차전지TOP10 | | <span style="color: cornflowerblue">-5.1<small>%</small></span> | - | - | - |
+| [RISE 2차전지TOP10인버스(합성)](/465350/) | -1<small>x</small> | <span style="color: cornflowerblue">-30.8<small>%</small></span> | 33.4<small>%</small> | 1.4<small>%</small> | 34.4<small>%</small> |

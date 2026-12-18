@@ -1,4 +1,4 @@
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------- | -------: | ------: | --------------: | ------------: | ------------: |
-| [SOL 미국배당다우존스(H)](/452360-vs-446720/) | <span style="color: tomato">10.3<small>%</small></span> | 13.7<small>%</small> | 0.75 | -17.6<small>%</small> | -3.8<small>%</small> |
-| SOL 미국배당다우존스 | <span style="color: tomato">13.5<small>%</small></span> | 13.9<small>%</small> | 0.97 | -13.3<small>%</small> | -3.3<small>%</small> |
+| [SOL 미국배당다우존스(H)](/452360-vs-446720/) | <span style="color: tomato">10.8<small>%</small></span> | 13.7<small>%</small> | 0.79 | -17.6<small>%</small> | -3.8<small>%</small> |
+| SOL 미국배당다우존스 | <span style="color: tomato">13.9<small>%</small></span> | 13.9<small>%</small> | 0.99 | -13.3<small>%</small> | -3.3<small>%</small> |
