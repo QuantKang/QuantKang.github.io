@@ -1,4 +1,4 @@
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------- | -------: | ------: | --------------: | ------------: | ------------: |
-| [ISPY](/ispy-vs-wdte/) | <span style="color: tomato">12.5<small>%</small></span> | 14.1<small>%</small> | 0.89 | -16.9<small>%</small> | -2.2<small>%</small> |
-| WDTE | <span style="color: tomato">9.8<small>%</small></span> | 12.6<small>%</small> | 0.78 | -15.8<small>%</small> | -2.1<small>%</small> |
+| [ISPY](/ispy-vs-wdte/) | <span style="color: tomato">13.0<small>%</small></span> | 14.1<small>%</small> | 0.92 | -16.9<small>%</small> | -2.2<small>%</small> |
+| WDTE | <span style="color: tomato">10.3<small>%</small></span> | 12.6<small>%</small> | 0.82 | -15.8<small>%</small> | -2.1<small>%</small> |
