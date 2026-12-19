@@ -2,7 +2,7 @@
 title: 오렌지사과의 네이버 블로그 최근 글 목록
 header:
   overlay_image: "/assets/images/report.jpg"
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 excerpt: 오렌지사과의 네이버 블로그에서 최근 작성한 글 50건을 정리한 목록입니다. 
 ##toc: true
 toc_sticky: false
@@ -18,6 +18,12 @@ categories:
 
 
 ## 최근 글 50건
+### [\[투자만화 4\] 분배금과 분배금 재투자](https://m.blog.naver.com/onuri2005/224520544724) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-19 · 투자만화</sup>
+※ 일반 과세 계좌에서 투자 시 분배금에 대해 전액 과세될 수 있는 해외 ETF를 가정했습니다. 참고 자료 [커버드콜 이해] 커버드콜 문답 - 커버드콜을 올바르게 이해하는 가장 쉬운 방법 [비교 목록] 커버드콜 vs 기초자산, ETF 비교 및 분산투자 콘텐츠 지도 이전 편과 다음 편 (클릭하여 보실 수 있습니다.
+
+### [개인이 가장 많이 산 국내 ETF TOP 7 + 주간 수익률 TOP 7 \| 2026년 12월 2주차 (+4주간)](https://m.blog.naver.com/onuri2005/224521949515) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-18 · 주간 ETF 시황</sup>
+2026년 12월 2주차 기준, 개인 투자자가 가장 많이 순매수한 국내 상장 ETF TOP 7을 정리했습니다. KRX 데이터를 기반으로 개인 누적 순매수 금액 기준으로 집계한 주간 ETF 순위입니다.
+
 ### [\[투자만화 3\] 커버드콜 장기 투자](https://m.blog.naver.com/onuri2005/224520491092) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-18 · 투자만화</sup>
 ※ 만화에 표시된 월 현금 흐름은 국민연금과 퇴직연금 수령액을 제외한 금액입니다. 실제 은퇴 생활에서는 여기에 각종 연금 수령액이 추가되므로, 커버드콜 투자자 역시 장기 투자를 통해 충분히 안정적인 생활이 가능할 수 있습니다.
 
@@ -27,13 +33,13 @@ categories:
 ### [PLUS 고배당주위클리커버드콜 2-2 (정리 - 기대와 다른 결과)](https://m.blog.naver.com/onuri2005/224520430666) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-17 · 주식투자</sup>
 지난 글에서는 기초자산과 콜옵션 매도 대상이 다른 경우, 기대와 달리 커버드콜의 변동성이 오히려 커질 수 있음을 살펴보았습니다. [지난 글] PLUS 고배당주위클리커버드콜 2-1 (기초자산과 불일치로 높아진 변동성 위험) 기초자산과 콜옵션 매도 대상이 다른 커버드콜 ETF 중 하나가 PLUS 고배당주위클리커버드콜(489030)입니다.
 
+{% include /commons/ads/adsense.html %}
+
 ### [\[투자만화 1\] 하락장에 강한 커버드콜!](https://m.blog.naver.com/onuri2005/224520114773) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-17 · 투자만화</sup>
 커버드콜은 상승장에서는 기초자산보다 수익률이 눈에 띄게 낮을 수 있으며, 이에 비해 하락장에서 손실 방어 효과는 충분히 크지 않은 경향을 가진 상품입니다. 참고 자료 [커버드콜 이해] 커버드콜 문답 - 커버드콜을 올바르게 이해하는 가장 쉬운 방법 [비교 목록] 커버드콜 vs 기초자산, ETF 비교 및 분산투자 콘텐츠 지도 다음 편 (클릭하여 보실 수 있습니다) ※ 본 콘텐츠는 투자 교육 목적의 해설 콘텐츠이며 투자 권유가 아닙니다.
 
 ### [TIGER 미국나스닥100타겟데일리커버드콜, 장기 투자하면 어떻게 될까? (은퇴·거치식·적립식·내 집 마련 등)](https://m.blog.naver.com/onuri2005/224518886094) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-16 · 주식투자</sup>
 미래에셋자산운용의 TIGER 미국나스닥100타겟데일리커버드콜(486290)은 나스닥 100 지수 편입 종목을 기초자산으로 보유하면서 나스닥 100 데일리 콜옵션을 매도하는 커버드콜입니다.
-
-{% include /commons/ads/adsense.html %}
 
 ### [\[엉뚱만화 2\] 오늘의 인기 가수](https://m.blog.naver.com/onuri2005/224519159367) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-16 · 엉뚱만화</sup>
 ➔ 오렌지사과의 더 많은 『엉뚱만화』, 『투자만화』
@@ -59,13 +65,13 @@ categories:
 ### [커버드콜 vs 기초자산 동일 현금 흐름 비교 (해외 주식 기반 해외 상장) \[26-11 업데이트, GPIX 외 5종\]](https://m.blog.naver.com/onuri2005/224502606763) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-10 · 주식투자</sup>
 해외 주식 기반 해외 상장 커버드콜과 기초자산의 공통 상장 기간에 대해 비과세 배당 재투자(TR) 및 동일 세후 현금 흐름 후 잔여 자산 변화를 다각도로 정리한 네프콘 채널 『데이터로 이해하는 투자』의 콘텐츠 업데이트 목록입니다.
 
+{% include /commons/ads/adsense.html %}
+
 ### [커버드콜에 대해 알고 투자한다는 착각](https://m.blog.naver.com/onuri2005/224511071137) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-10 · 주식투자</sup>
 커버드콜과 기초자산을 비교 분석하는 글을 올리면 자주 보게 되는 댓글 유형이 있습니다. 나는 커버드콜의 장단점을 충분히 이해하고 투자하고 있습니다. 투자자마다 투자 목적이 다릅니다.
 
 ### [수익률 순서 위험 발생 사례와 예금 우선 지출의 효과와 한계 (은퇴의 수학 8)](https://m.blog.naver.com/onuri2005/224510153908) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-09 · 주식투자</sup>
 지난 글에서는 주식에 투자하면서 정기적으로 현금 흐름을 만들 때 발생할 수 있는 수익률 순서 위험(sequence of returns risk)을 SPY와 EWY의 사례로 살펴보았습니다.
-
-{% include /commons/ads/adsense.html %}
 
 ### [TIGER 미국3개지수액티브 3. 어느 자산에 투자해야 할까? (선택이 어려운 이유)](https://m.blog.naver.com/onuri2005/224508640212) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-08 · 주식투자</sup>
 지난 글에서는 TIGER 미국3개지수액티브(0273T0)의 자산이 어떻게 구성되어 있는지, 그리고 이러한 자산배분 ETF에 투자하면 어떤 이점을 얻을 수 있는지 살펴보았습니다. 자산배분 ETF를 이용하면 상대적으로 저렴한 비용으로 리밸런싱 작업을 자산운용사에 맡길 수 있습니다.
@@ -91,13 +97,13 @@ categories:
 ### [국내 상장 ETF 현황 - 종류, 규모와 순위 (2026년 11월)](https://m.blog.naver.com/onuri2005/224502582830) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-03 · 주식투자</sup>
 국내 상장 ETF를 순자산총액 기준으로 대분류별 비중과 각 분류에서 순자산총액이 큰 ETF를 정리합니다. 기준일: 2026년 11월 마지막 거래일 자산 기준: 순자산총액 (ETF의 규모를 나타내는 지표로, 시가총액과 유사) 기초 데이터 출처: 한국거래소 정리 방법 국내 주식시장의 대표 지수인 코스피 200과 코스닥 150, 미국 주식시장의 대표 지수인 S&P 500과 NASDAQ 100을 기준으로 관련 ETF를 분류했습니다.
 
+{% include /commons/ads/adsense.html %}
+
 ### [커버드콜 vs 기초자산 거치식·적립식·인출식 투자 시 잔여 자산 차이 (26-11 업데이트)](https://m.blog.naver.com/onuri2005/224501574060) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-03 · 주식투자</sup>
 투자자의 관심도가 높은 주요 커버드콜과 기초자산을 대상으로, 거치식·적립식·인출식으로 투자했을 때의 잔여 자산 차이를 분석한 콘텐츠를 네프콘 채널 『데이터로 이해하는 투자』에 업데이트했습니다.
 
 ### [ETF 거치식·적립식·인출식 투자 시뮬레이터 소개 \[26-11\]](https://m.blog.naver.com/onuri2005/224501476501) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-02 · 주식투자</sup>
 주요 ETF의 과거 데이터를 기반으로 거치식, 적립식, 인출식 등 다양한 투자 방식을 시뮬레이션하고, 수익률, 변동성, 최대 낙폭(MDD) 등 여러 지표를 함께 비교할 수 있는 구글 시트입니다.
-
-{% include /commons/ads/adsense.html %}
 
 ### [금융감독원 "커버드콜 ETF 투자자 유의사항" 보도자료, 실제 데이터로 살펴보기](https://m.blog.naver.com/onuri2005/224500062466) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-01 · 주식투자</sup>
 금융감독원이 2026년 12월 1일 배포한 "커버드콜 ETF 관련 투자자 유의사항 안내" 보도자료를 소개하고, 이와 관련한 사항 위주로 커버드콜을 해설합니다. 보도자료는 총 다섯 페이지로 구성되어 있으며, 첫 페이지에는 다음과 같이 주요 내용이 정리되어 있습니다.
@@ -123,13 +129,13 @@ categories:
 ### [\[영상\] KODEX 미국나스닥100데일리커버드콜OTM 현금 흐름 (vs KODEX 미국나스닥100, 1억원 거치)](https://m.blog.naver.com/onuri2005/224493426398) <sup style="font-weight: normal; font-size: 0.7em;">2026-11-26 · 주식투자</sup>
 삼성자산운용의 KODEX 미국나스닥100데일리커버드콜OTM(494300)과 기초자산인 KODEX 미국나스닥100(379810)의 공통 상장 기간에 대해 비과세 배당 재투자 수익률과 동일 세후 현금 현금 흐름 후 잔여 자산을 비교해 봅니다.
 
+{% include /commons/ads/adsense.html %}
+
 ### [KODEX 미국S&P500배당귀족커버드콜(합성 H) 1-1 (환헤지로 더 커진 위험)](https://m.blog.naver.com/onuri2005/224491934067) <sup style="font-weight: normal; font-size: 0.7em;">2026-11-26 · 주식투자</sup>
 장기 투자 관점에서 흥미롭거나, 상품화 이유를 납득하기 어렵거나, 또는 아쉬운 ETF를 하나씩 살펴보는 연재입니다. 그 첫 번째로 삼성자산운용의 KODEX 미국S&P500배당귀족커버드콜(합성 H)(276970)를 살펴봅니다.
 
 ### [\[영상\] TIGER 미국배당다우존스타겟데일리커버드콜 현금 흐름 (vs TIGER 미국배당다우존스, 1억원 거치)](https://m.blog.naver.com/onuri2005/224490144739) <sup style="font-weight: normal; font-size: 0.7em;">2026-11-25 · 주식투자</sup>
 미래에셋자산운용의 TIGER 미국배당다우존스타겟데일리커버드콜(0008S0)와 기초자산인 TIGER 미국배당다우존스(458730)의 공통 상장 기간에 대해 수익률과 현금 흐름을 비교해 봅니다.
-
-{% include /commons/ads/adsense.html %}
 
 ### [KODEX 200타겟위클리커버드콜 절세 효과? 정말 세금을 덜 냈을까?](https://m.blog.naver.com/onuri2005/224490066106) <sup style="font-weight: normal; font-size: 0.7em;">2026-11-24 · 주식투자</sup>
 지금까지 커버드콜이 하락장이나 횡보장에서 기초자산보다 유리하다는 이야기가 사실과 다를 수 있으며, 장기적으로 기초자산의 수익률이 커버드콜보다 점차 유리해지는 경향도 살펴보았습니다. 또한 커버드콜 투자 시 계좌에 표시되는 수익률은 분배금 재투자를 포함한 전체 투자 성과보다 낮게 나타나는 경향도 확인했습니다.
@@ -155,13 +161,13 @@ categories:
 ### [개인이 가장 많이 산 국내 ETF TOP 7 + 주간 수익률 TOP 7 \| 2026년 11월 3주차 (+4주간)](https://m.blog.naver.com/onuri2005/224485111011) <sup style="font-weight: normal; font-size: 0.7em;">2026-11-20 · 주간 ETF 시황</sup>
 2026년 11월 3주차 기준, 개인 투자자가 가장 많이 순매수한 국내 상장 ETF TOP 7을 정리했습니다. KRX 데이터를 기반으로 개인 누적 순매수 금액 기준으로 집계한 주간 ETF 순위입니다.
 
+{% include /commons/ads/adsense.html %}
+
 ### [TQQQ는 장기 투자 포트폴리오에 어느 정도 비중으로 편입될까? (포트폴리오 최적화)](https://m.blog.naver.com/onuri2005/224483523929) <sup style="font-weight: normal; font-size: 0.7em;">2026-11-20 · 주식투자</sup>
 지난 글에서는 커버드콜보다 기초자산이 유리하다는 이야기가 단순히 장기 수익률 차이 때문이 아님을 경력 사원 채용에 비유해 설명했습니다. [지난 글] 수익률만 본다면 커버드콜 대신 TQQQ에 투자해야 하는 것 아니냐는 오해 커버드콜(주로 패시브 커버드콜)과 기초자산의 위험을 동일한 수준으로 맞추면 기초자산의 수익률이 더 높은 경향을 보입니다.
 
 ### [\[영상\] RISE 미국S&P500데일리고정커버드콜 현금 흐름 (vs RISE 미국S&P500 , 1억원 거치)](https://m.blog.naver.com/onuri2005/224483537771) <sup style="font-weight: normal; font-size: 0.7em;">2026-11-19 · 주식투자</sup>
 KB자산운용의 RISE 미국S&P500데일리고정커버드콜(0138T0)과 기초자산인 RISE 미국S&P500(379780)의 공통 상장 기간에 대해 수익률과 현금 흐름을 비교해 봅니다.
-
-{% include /commons/ads/adsense.html %}
 
 ### [수익률만 본다면 커버드콜이나 기초자산 대신 TQQQ에 투자해야 하는 것 아니냐는 오해](https://m.blog.naver.com/onuri2005/224483156493) <sup style="font-weight: normal; font-size: 0.7em;">2026-11-19 · 주식투자</sup>
 커버드콜과 기초자산 비교 글을 올리면, 수익률만 고려한다면 커버드콜 대신 기초자산에 투자할 것이 아니라 장기 수익률이 더 높았던 TQQQ(나스닥 3배 레버리지 ETF)와 같은 레버리지 ETF에 투자해야 하는 것이 아니냐는 댓글이 달리곤 합니다.
@@ -171,12 +177,6 @@ KB자산운용의 RISE 미국S&P500데일리고정커버드콜(0138T0)과 기초
 
 ### [\[영상\] TIGER 200타겟위클리커버드콜 현금 흐름 (vs TIGER 200, 1억원 거치)](https://m.blog.naver.com/onuri2005/224480923895) <sup style="font-weight: normal; font-size: 0.7em;">2026-11-17 · 주식투자</sup>
 미래에셋자산운용의 TIGER 200타겟위클리커버드콜(0104N0)과 기초자산인 TIGER 200(102110)의 공통 상장 기간에 대해 수익률과 현금 흐름을 비교해 봅니다. 2026년 9월 기준 약 1.
-
-### [이 달의 포트폴리오 26-10, SPY + EWY(국내장) + GLD(금) + BIL(달러 예금) + 원화 예금 \[10년\]](https://m.blog.naver.com/onuri2005/224479432525) <sup style="font-weight: normal; font-size: 0.7em;">2026-11-16 · 주식투자</sup>
-2026년 10월까지 지난 10년간의 데이터를 바탕으로 살펴본 거치식, 적립식, 인출식(현금 흐름) 포트폴리오 구성 사례입니다. 데이터 출처 글에서 2년 투자 시 잔여 자산(거치식·적립식) 또는 현금 흐름(인출식)의 CVaR 95%를 기준으로 선정한 TOP 5 포트폴리오를 발췌하여 정리했습니다.
-
-### [투자의 수학 21. 거치식, 적립식, 인출식의 관계는?](https://m.blog.naver.com/onuri2005/224477956768) <sup style="font-weight: normal; font-size: 0.7em;">2026-11-15 · 주식투자</sup>
-지난 글에서는 거치식, 적립식, 인출식 투자를 각각 수식으로 모델링하고, 특정 시점의 잔여 자산을 주수로 표현하면 세 가지 투자 방식을 유사한 형태로 나타낼 수 있음을 살펴보았습니다.
 
 
 
