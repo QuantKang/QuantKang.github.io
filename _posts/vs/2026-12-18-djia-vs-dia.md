@@ -1,7 +1,7 @@
 ---
 layout: single
 title: DJIA vs DIA
-excerpt: DJIA의 최근 4년 9개월 CAGR은 7.4%로 DIA의 10.5%보다 -3.1% 낮았습니다.
+excerpt: DJIA의 최근 4년 9개월 CAGR은 7.4%로 DIA의 10.6%보다 -3.2% 낮았습니다.
 header:
   overlay_color: "#333"
   show_overlay_excerpt: false
@@ -32,16 +32,16 @@ DJIA의 수익률이 DIA보다 지속적으로 우세하면 상승하고, 반대
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------------ | ------: | -----------: | -------: | ------: | -------: |
 | DJIA | <span style="color: tomato">7.4<small>%</small></span> | 11.1<small>%</small> | 0.66 | -16.9<small>%</small> | -3.3<small>%</small> |
-| DIA | <span style="color: tomato">10.5<small>%</small></span> | 15.1<small>%</small> | 0.70 | -17.8<small>%</small> | -3.4<small>%</small> |
+| DIA | <span style="color: tomato">10.6<small>%</small></span> | 15.1<small>%</small> | 0.70 | -17.8<small>%</small> | -3.4<small>%</small> |
 
 <!-- more -->
 
 
 성과를 분석하는 전통적인 방법인 수익률과 위험도[^fn_vs_risk]를 살펴봅니다.
 
-**수익률 지표 (CAGR):** DJIA의 CAGR은 7.4%로 DIA의 10.5%보다 -3.1% 낮았습니다. (낮은 수익률)[^fn_vs_comp]
+**수익률 지표 (CAGR):** DJIA의 CAGR은 7.4%로 DIA의 10.6%보다 -3.2% 낮았습니다. (낮은 수익률)[^fn_vs_comp]
 
-**위험도 지표 (표준편차):** DJIA의 표준편차는 11.1%로 DIA의 15.1%보다 -3.9% 낮았습니다. (낮은 위험도)
+**위험도 지표 (표준편차):** DJIA의 표준편차는 11.1%로 DIA의 15.1%보다 -4.0% 낮았습니다. (낮은 위험도)
 
 **위험도 지표 (MDD):** DJIA의 16.9%의 MDD는 DIA의 17.8%와 비슷했습니다. (비슷한 위험도)
 
@@ -75,9 +75,9 @@ DIA<sub>STD</sub>는 표준편차를 맞춘[^fn_vs_weighting] 경우이고, DIA<
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------------ | ------: | -----------: | -------: | ------: | -------: |
 | DJIA | <span style="color: tomato">7.4<small>%</small></span> | 11.1<small>%</small> | 0.66 | -16.9<small>%</small> | -3.3<small>%</small> |
-| DIA | <span style="color: tomato">10.5<small>%</small></span> | 15.1<small>%</small> | 0.70 | -17.8<small>%</small> | -3.4<small>%</small> |
+| DIA | <span style="color: tomato">10.6<small>%</small></span> | 15.1<small>%</small> | 0.70 | -17.8<small>%</small> | -3.4<small>%</small> |
 | DIA<sub>STD</sub> <small>(74%)</small> | <span style="color: tomato">7.9<small>%</small></span> | 11.1<small>%</small> | 0.71 | -13.3<small>%</small> | -2.5<small>%</small> |
-| DIA<sub>MDD</sub> <small>(95%)</small> | <span style="color: tomato">10.0<small>%</small></span> | 14.4<small>%</small> | 0.70 | -16.9<small>%</small> | -3.2<small>%</small> |
+| DIA<sub>MDD</sub> <small>(95%)</small> | <span style="color: tomato">10.1<small>%</small></span> | 14.4<small>%</small> | 0.70 | -16.9<small>%</small> | -3.2<small>%</small> |
 
 
 
@@ -85,7 +85,7 @@ DIA<sub>STD</sub>는 표준편차를 맞춘[^fn_vs_weighting] 경우이고, DIA<
 
 **위험도 지표 (표준편차):** 74% 투자 비중으로 표준편차를 비슷한 수준으로 맞추면, CAGR은 7.9%로 DJIA의 7.4%와 비슷했습니다. (비슷한 수익률)
 
-**위험도 지표 (MDD):** 95% 투자 비중으로 하여 MDD를 비슷한 수준으로 맞추면, CAGR은 10.0%로 DJIA의 7.4%보다 2.6% 높았습니다. (높은 수익률)
+**위험도 지표 (MDD):** 95% 투자 비중으로 하여 MDD를 비슷한 수준으로 맞추면, CAGR은 10.1%로 DJIA의 7.4%보다 2.7% 높았습니다. (높은 수익률)
 
 
 

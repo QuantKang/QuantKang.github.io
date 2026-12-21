@@ -1,7 +1,7 @@
 ---
 layout: single
 title: PFFD vs SPY
-excerpt: PFFD의 최근 9년 3개월 CAGR은 1.3%로 SPY의 14.0%보다 -12.6% 낮았습니다.
+excerpt: PFFD의 최근 9년 3개월 CAGR은 1.3%로 SPY의 14.0%보다 -12.7% 낮았습니다.
 header:
   overlay_color: "#333"
   show_overlay_excerpt: false
@@ -34,14 +34,14 @@ PFFD의 수익률이 SPY보다 지속적으로 우세하면 상승하고, 반대
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------------ | ------: | -----------: | -------: | ------: | -------: |
 | PFFD | <span style="color: tomato">1.3<small>%</small></span> | 12.6<small>%</small> | 0.11 | -30.9<small>%</small> | -6.6<small>%</small> |
-| SPY | <span style="color: tomato">14.0<small>%</small></span> | 18.8<small>%</small> | 0.74 | -33.7<small>%</small> | -4.7<small>%</small> |
+| SPY | <span style="color: tomato">14.0<small>%</small></span> | 18.8<small>%</small> | 0.75 | -33.7<small>%</small> | -4.7<small>%</small> |
 
 <!-- more -->
 
 
 성과를 분석하는 전통적인 방법인 수익률과 위험도[^fn_vs_risk]를 살펴봅니다.
 
-**수익률 지표 (CAGR):** PFFD의 CAGR은 1.3%로 SPY의 14.0%보다 -12.6% 낮았습니다. (낮은 수익률)[^fn_vs_comp]
+**수익률 지표 (CAGR):** PFFD의 CAGR은 1.3%로 SPY의 14.0%보다 -12.7% 낮았습니다. (낮은 수익률)[^fn_vs_comp]
 
 **위험도 지표 (표준편차):** PFFD의 표준편차는 12.6%로 SPY의 18.8%보다 -6.1% 낮았습니다. (낮은 위험도)
 
@@ -77,8 +77,8 @@ SPY<sub>STD</sub>는 표준편차를 맞춘[^fn_vs_weighting] 경우이고, SPY<
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------------ | ------: | -----------: | -------: | ------: | -------: |
 | PFFD | <span style="color: tomato">1.3<small>%</small></span> | 12.6<small>%</small> | 0.11 | -30.9<small>%</small> | -6.6<small>%</small> |
-| SPY | <span style="color: tomato">14.0<small>%</small></span> | 18.8<small>%</small> | 0.74 | -33.7<small>%</small> | -4.7<small>%</small> |
-| SPY<sub>STD</sub> <small>(67%)</small> | <span style="color: tomato">9.6<small>%</small></span> | 12.6<small>%</small> | 0.76 | -23.7<small>%</small> | -3.0<small>%</small> |
+| SPY | <span style="color: tomato">14.0<small>%</small></span> | 18.8<small>%</small> | 0.75 | -33.7<small>%</small> | -4.7<small>%</small> |
+| SPY<sub>STD</sub> <small>(67%)</small> | <span style="color: tomato">9.6<small>%</small></span> | 12.6<small>%</small> | 0.76 | -23.6<small>%</small> | -3.0<small>%</small> |
 | SPY<sub>MDD</sub> <small>(92%)</small> | <span style="color: tomato">12.9<small>%</small></span> | 17.2<small>%</small> | 0.75 | -31.3<small>%</small> | -4.3<small>%</small> |
 
 
@@ -87,7 +87,7 @@ SPY<sub>STD</sub>는 표준편차를 맞춘[^fn_vs_weighting] 경우이고, SPY<
 
 **위험도 지표 (표준편차):** 67% 투자 비중으로 표준편차를 비슷한 수준으로 맞추면, CAGR은 9.6%로 PFFD의 1.3%보다 8.3% 높았습니다. (높은 수익률)
 
-**위험도 지표 (MDD):** 92% 투자 비중으로 하여 MDD를 비슷한 수준으로 맞추면, CAGR은 12.9%로 PFFD의 1.3%보다 11.5% 높았습니다. (높은 수익률)
+**위험도 지표 (MDD):** 92% 투자 비중으로 하여 MDD를 비슷한 수준으로 맞추면, CAGR은 12.9%로 PFFD의 1.3%보다 11.6% 높았습니다. (높은 수익률)
 
 
 

@@ -1,4 +1,4 @@
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------- | -------: | ------: | --------------: | ------------: | ------------: |
-| [RISE 200위클리커버드콜](/475720-vs-069500/) | <span style="color: tomato">14.2<small>%</small></span> | 30.6<small>%</small> | 0.47 | -41.9<small>%</small> | -9.4<small>%</small> |
-| KODEX 200 | <span style="color: tomato">35.6<small>%</small></span> | 42.6<small>%</small> | 0.84 | -50.5<small>%</small> | -11.3<small>%</small> |
+| [RISE 200위클리커버드콜](/475720-vs-069500/) | <span style="color: tomato">14.9<small>%</small></span> | 30.6<small>%</small> | 0.49 | -41.9<small>%</small> | -9.5<small>%</small> |
+| KODEX 200 | <span style="color: tomato">36.9<small>%</small></span> | 42.6<small>%</small> | 0.87 | -50.5<small>%</small> | -11.3<small>%</small> |
