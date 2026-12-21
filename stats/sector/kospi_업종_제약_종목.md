@@ -5,7 +5,7 @@ excerpt: KOSPI 제약 업종 종목별 시가총액 비중입니다. 종목별�
 header:
   overlay_color: "#800000"
   show_overlay_excerpt: false
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-21
 ---
 
 
@@ -16,50 +16,50 @@ last_modified_at: 2026-12-18
 
 | **종목** | **PER** | **PBR** | **DIV** | **비중** |
 | :------- | ------: | ------: | ------: | -------: |
-| [삼성바이오로직스](/207940/) | 52.1 | 8.6 | - | 48.6<small>%</small> |
-| [셀트리온](/068270/) | 47.5 | 2.8 | 0.3<small>%</small> | 30.3<small>%</small> |
-| [유한양행](/000100/) | 28.8 | 2.4 | 0.8<small>%</small> | 4.4<small>%</small> |
-| [한미약품](/128940/) | 34.5 | 4.7 | 0.4<small>%</small> | 3.6<small>%</small> |
-| [한올바이오파마](/009420/) | - | 19.4 | - | 2.0<small>%</small> |
+| [삼성바이오로직스](/207940/) | 51.7 | 8.5 | - | 48.6<small>%</small> |
+| [셀트리온](/068270/) | 46.6 | 2.8 | 0.4<small>%</small> | 30.3<small>%</small> |
+| [유한양행](/000100/) | 28.9 | 2.4 | 0.8<small>%</small> | 4.4<small>%</small> |
+| [한미약품](/128940/) | 33.6 | 4.6 | 0.4<small>%</small> | 3.6<small>%</small> |
+| [한올바이오파마](/009420/) | - | 18.2 | - | 2.0<small>%</small> |
 | [SK바이오사이언스](/302440/) | - | 1.6 | - | 1.9<small>%</small> |
 | [녹십자](/006280/) | - | 1.1 | 1.2<small>%</small> | 1.0<small>%</small> |
-| [대웅제약](/069620/) | 5.5 | 1.1 | 0.6<small>%</small> | 0.9<small>%</small> |
-| [대웅](/003090/) | 3.9 | 0.6 | 1.2<small>%</small> | 0.6<small>%</small> |
-| [종근당](/185750/) | 11.0 | 0.8 | 0.8<small>%</small> | 0.6<small>%</small> |
-| 보령 | 11.6 | 0.9 | 1.8<small>%</small> | 0.5<small>%</small> |
+| [대웅제약](/069620/) | 5.7 | 1.1 | 0.6<small>%</small> | 0.9<small>%</small> |
+| [대웅](/003090/) | 4.0 | 0.6 | 1.2<small>%</small> | 0.6<small>%</small> |
+| [종근당](/185750/) | 10.9 | 0.8 | 0.8<small>%</small> | 0.6<small>%</small> |
+| 보령 | 11.8 | 0.9 | 1.8<small>%</small> | 0.5<small>%</small> |
 | 명인제약 | 6.3 | 0.8 | 3.5<small>%</small> | 0.4<small>%</small> |
 | JW중외제약 | 9.8 | 1.6 | 2.6<small>%</small> | 0.4<small>%</small> |
 | 바이오노트 | - | 0.3 | 5.2<small>%</small> | 0.3<small>%</small> |
-| 삼양바이오팜 | 160.5 | 1.5 | - | 0.3<small>%</small> |
-| 일동제약 | 14.2 | 1.7 | 1.5<small>%</small> | 0.3<small>%</small> |
+| 삼양바이오팜 | 180.7 | 1.7 | - | 0.3<small>%</small> |
+| 일동제약 | 14.1 | 1.7 | 1.5<small>%</small> | 0.3<small>%</small> |
 | 신풍제약 | 48.1 | 1.6 | - | 0.3<small>%</small> |
-| 부광약품 | 25.8 | 1.1 | 3.2<small>%</small> | 0.3<small>%</small> |
-| 동아에스티 | - | 0.5 | 2.0<small>%</small> | 0.2<small>%</small> |
-| 광동제약 | 12.9 | 0.5 | 1.5<small>%</small> | 0.2<small>%</small> |
-| 유나이티드제약 | 6.6 | 0.6 | 3.5<small>%</small> | 0.2<small>%</small> |
-| 일성아이에스 | 125.9 | 0.4 | 5.6<small>%</small> | 0.2<small>%</small> |
-| 삼진제약 | 10.7 | 0.9 | 3.8<small>%</small> | 0.2<small>%</small> |
-| 영진약품 | - | 1.3 | - | 0.1<small>%</small> |
-| 종근당홀딩스 | 4.2 | 0.3 | 3.9<small>%</small> | 0.1<small>%</small> |
-| 현대약품 | 78.1 | 2.4 | 0.4<small>%</small> | 0.1<small>%</small> |
+| 부광약품 | 26.3 | 1.2 | 3.1<small>%</small> | 0.3<small>%</small> |
+| 동아에스티 | - | 0.5 | 1.9<small>%</small> | 0.2<small>%</small> |
+| 광동제약 | 13.3 | 0.5 | 1.4<small>%</small> | 0.2<small>%</small> |
+| 유나이티드제약 | 6.6 | 0.6 | 3.6<small>%</small> | 0.2<small>%</small> |
+| 일성아이에스 | 123.5 | 0.4 | 5.7<small>%</small> | 0.2<small>%</small> |
+| 삼진제약 | 10.5 | 0.9 | 3.9<small>%</small> | 0.2<small>%</small> |
+| 영진약품 | - | 1.4 | - | 0.1<small>%</small> |
+| 종근당홀딩스 | 4.3 | 0.3 | 3.8<small>%</small> | 0.1<small>%</small> |
+| 현대약품 | 77.5 | 2.4 | 0.4<small>%</small> | 0.1<small>%</small> |
 | 이연제약 | - | 0.8 | - | 0.1<small>%</small> |
 | 환인제약 | 12.8 | 0.5 | 2.7<small>%</small> | 0.1<small>%</small> |
 | JW생명과학 | 5.9 | 0.8 | 5.1<small>%</small> | 0.1<small>%</small> |
 | 대원제약 | - | 0.6 | 3.2<small>%</small> | 0.1<small>%</small> |
-| 일양약품 | 16.7 | 0.5 | 2.5<small>%</small> | 0.1<small>%</small> |
-| 하나제약 | 16.2 | 0.5 | 3.2<small>%</small> | 0.1<small>%</small> |
+| 일양약품 | 20.8 | 0.6 | 2.0<small>%</small> | 0.1<small>%</small> |
+| 하나제약 | 16.3 | 0.5 | 3.1<small>%</small> | 0.1<small>%</small> |
 | 제일약품 | 5.6 | 0.6 | - | 0.1<small>%</small> |
 | 동성제약 | - | 1.0 | - | 0.1<small>%</small> |
-| 동화약품 | 16.3 | 0.4 | 1.3<small>%</small> | 0.1<small>%</small> |
-| 삼일제약 | - | 1.2 | - | 0.1<small>%</small> |
+| 동화약품 | 16.4 | 0.4 | 1.3<small>%</small> | 0.1<small>%</small> |
+| 삼일제약 | - | 1.1 | - | 0.1<small>%</small> |
 | 한독 | - | 0.4 | 2.5<small>%</small> | 0.1<small>%</small> |
-| 경보제약 | 625.0 | 0.8 | 1.0<small>%</small> | 0.1<small>%</small> |
+| 경보제약 | 618.8 | 0.8 | 1.0<small>%</small> | 0.1<small>%</small> |
 | 삼성제약 | 10.0 | 1.0 | - | 0.1<small>%</small> |
 | 유한양행우 | - | - | 0.9<small>%</small> | 0.1<small>%</small> |
 | 종근당바이오 | - | 0.5 | - | 0.1<small>%</small> |
 | 일동홀딩스 | 5.3 | 0.3 | 1.9<small>%</small> | 0.0<small>%</small> |
 | 팜젠사이언스 | - | 0.5 | - | 0.0<small>%</small> |
-| 국제약품 | 11.0 | 0.7 | 1.0<small>%</small> | 0.0<small>%</small> |
+| 국제약품 | 11.1 | 0.7 | 1.0<small>%</small> | 0.0<small>%</small> |
 | 유유제약 | 7.7 | 0.5 | 3.0<small>%</small> | 0.0<small>%</small> |
 | 오리엔트바이오 | - | 0.5 | - | 0.0<small>%</small> |
 | 에이프로젠 | - | 0.2 | - | 0.0<small>%</small> |
@@ -68,9 +68,9 @@ last_modified_at: 2026-12-18
 | 에이프로젠바이오로직스 | - | 0.1 | - | 0.0<small>%</small> |
 | 신풍제약우 | - | - | - | 0.0<small>%</small> |
 | JW중외제약2우B | - | - | 1.4<small>%</small> | 0.0<small>%</small> |
-| 유유제약1우 | - | - | 3.5<small>%</small> | 0.0<small>%</small> |
+| 유유제약1우 | - | - | 3.6<small>%</small> | 0.0<small>%</small> |
 | JW중외제약우 | - | - | 3.3<small>%</small> | 0.0<small>%</small> |
-| 일양약품우 | - | - | 2.9<small>%</small> | 0.0<small>%</small> |
+| 일양약품우 | - | - | 2.2<small>%</small> | 0.0<small>%</small> |
 | 유유제약2우B | - | - | 1.7<small>%</small> | 0.0<small>%</small> |
 
 {% include commons/footnotes.md %}
