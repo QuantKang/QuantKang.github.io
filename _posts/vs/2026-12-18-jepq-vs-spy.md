@@ -34,7 +34,7 @@ JEPQ의 수익률이 SPY보다 지속적으로 우세하면 상승하고, 반대
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------------ | ------: | -----------: | -------: | ------: | -------: |
 | JEPQ | <span style="color: tomato">13.7<small>%</small></span> | 17.5<small>%</small> | 0.78 | -20.1<small>%</small> | -3.5<small>%</small> |
-| SPY | <span style="color: tomato">13.6<small>%</small></span> | 17.1<small>%</small> | 0.79 | -18.8<small>%</small> | -3.3<small>%</small> |
+| SPY | <span style="color: tomato">13.6<small>%</small></span> | 17.1<small>%</small> | 0.80 | -18.8<small>%</small> | -3.3<small>%</small> |
 
 <!-- more -->
 
@@ -77,15 +77,15 @@ SPY<sub>STD</sub>는 표준편차를 맞춘[^fn_vs_weighting] 경우이고, SPY<
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------------ | ------: | -----------: | -------: | ------: | -------: |
 | JEPQ | <span style="color: tomato">13.7<small>%</small></span> | 17.5<small>%</small> | 0.78 | -20.1<small>%</small> | -3.5<small>%</small> |
-| SPY | <span style="color: tomato">13.6<small>%</small></span> | 17.1<small>%</small> | 0.79 | -18.8<small>%</small> | -3.3<small>%</small> |
-| SPY<sub>STD</sub> <small>(102%)</small> | <span style="color: tomato">13.9<small>%</small></span> | 17.5<small>%</small> | 0.79 | -19.2<small>%</small> | -3.4<small>%</small> |
+| SPY | <span style="color: tomato">13.6<small>%</small></span> | 17.1<small>%</small> | 0.80 | -18.8<small>%</small> | -3.3<small>%</small> |
+| SPY<sub>STD</sub> <small>(102%)</small> | <span style="color: tomato">14.0<small>%</small></span> | 17.5<small>%</small> | 0.80 | -19.2<small>%</small> | -3.4<small>%</small> |
 | SPY<sub>MDD</sub> <small>(107%)</small> | <span style="color: tomato">14.5<small>%</small></span> | 18.3<small>%</small> | 0.79 | -20.0<small>%</small> | -3.5<small>%</small> |
 
 
 
 각각의 경우를 JEPQ의 성과와 비교해 봅니다.
 
-**위험도 지표 (표준편차):** 102% 투자 비중으로 표준편차를 비슷한 수준으로 맞추면, CAGR은 13.9%로 JEPQ의 13.7%와 비슷했습니다. (비슷한 수익률)
+**위험도 지표 (표준편차):** 102% 투자 비중으로 표준편차를 비슷한 수준으로 맞추면, CAGR은 14.0%로 JEPQ의 13.7%와 비슷했습니다. (비슷한 수익률)
 
 **위험도 지표 (MDD):** 107% 투자 비중으로 하여 MDD를 비슷한 수준으로 맞추면, CAGR은 14.5%로 JEPQ의 13.7%와 비슷했습니다. (비슷한 수익률)
 

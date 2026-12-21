@@ -34,7 +34,7 @@ FMAG의 수익률이 SPY보다 지속적으로 우세하면 상승하고, 반대
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------------ | ------: | -----------: | -------: | ------: | -------: |
 | FMAG | <span style="color: tomato">9.1<small>%</small></span> | 20.0<small>%</small> | 0.45 | -32.9<small>%</small> | -8.6<small>%</small> |
-| SPY | <span style="color: tomato">12.9<small>%</small></span> | 16.9<small>%</small> | 0.76 | -24.5<small>%</small> | -5.0<small>%</small> |
+| SPY | <span style="color: tomato">12.9<small>%</small></span> | 16.9<small>%</small> | 0.77 | -24.5<small>%</small> | -5.0<small>%</small> |
 
 <!-- more -->
 
@@ -77,9 +77,9 @@ SPY<sub>STD</sub>는 표준편차를 맞춘[^fn_vs_weighting] 경우이고, SPY<
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------------ | ------: | -----------: | -------: | ------: | -------: |
 | FMAG | <span style="color: tomato">9.1<small>%</small></span> | 20.0<small>%</small> | 0.45 | -32.9<small>%</small> | -8.6<small>%</small> |
-| SPY | <span style="color: tomato">12.9<small>%</small></span> | 16.9<small>%</small> | 0.76 | -24.5<small>%</small> | -5.0<small>%</small> |
-| SPY<sub>STD</sub> <small>(118%)</small> | <span style="color: tomato">15.1<small>%</small></span> | 20.0<small>%</small> | 0.75 | -28.7<small>%</small> | -6.0<small>%</small> |
-| SPY<sub>MDD</sub> <small>(134%)</small> | <span style="color: tomato">16.9<small>%</small></span> | 22.7<small>%</small> | 0.74 | -32.2<small>%</small> | -6.9<small>%</small> |
+| SPY | <span style="color: tomato">12.9<small>%</small></span> | 16.9<small>%</small> | 0.77 | -24.5<small>%</small> | -5.0<small>%</small> |
+| SPY<sub>STD</sub> <small>(118%)</small> | <span style="color: tomato">15.1<small>%</small></span> | 20.0<small>%</small> | 0.76 | -28.7<small>%</small> | -6.0<small>%</small> |
+| SPY<sub>MDD</sub> <small>(134%)</small> | <span style="color: tomato">17.0<small>%</small></span> | 22.7<small>%</small> | 0.75 | -32.2<small>%</small> | -6.9<small>%</small> |
 
 
 
@@ -87,7 +87,7 @@ SPY<sub>STD</sub>는 표준편차를 맞춘[^fn_vs_weighting] 경우이고, SPY<
 
 **위험도 지표 (표준편차):** 118% 투자 비중으로 표준편차를 비슷한 수준으로 맞추면, CAGR은 15.1%로 FMAG의 9.1%보다 6.0% 높았습니다. (높은 수익률)
 
-**위험도 지표 (MDD):** 134% 투자 비중으로 하여 MDD를 비슷한 수준으로 맞추면, CAGR은 16.9%로 FMAG의 9.1%보다 7.8% 높았습니다. (높은 수익률)
+**위험도 지표 (MDD):** 134% 투자 비중으로 하여 MDD를 비슷한 수준으로 맞추면, CAGR은 17.0%로 FMAG의 9.1%보다 7.9% 높았습니다. (높은 수익률)
 
 
 
@@ -100,7 +100,7 @@ SPY<sub>STD</sub>는 표준편차를 맞춘[^fn_vs_weighting] 경우이고, SPY<
 지난 5년 10개월간 거치식으로 투자했다고 가정합니다.
 
 SPY의 투자 비중을 조절하여 표준편차나 MDD를 동일하게 맞추면, CAGR이 평균 16.0%인 포트폴리오를 만들 수 있습니다.
-이 포트폴리오는 FMAG의 9.1%보다 6.9% 높았습니다.
+이 포트폴리오는 FMAG의 9.1%보다 7.0% 높았습니다.
 
 ### FMAG &lt; SPY
 {: .text-center}

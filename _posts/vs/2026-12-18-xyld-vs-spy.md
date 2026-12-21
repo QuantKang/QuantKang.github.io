@@ -1,7 +1,7 @@
 ---
 layout: single
 title: XYLD vs SPY
-excerpt: XYLD의 최근 13년 5개월 CAGR은 8.1%로 SPY의 13.9%보다 -5.8% 낮았습니다.
+excerpt: XYLD의 최근 13년 5개월 CAGR은 8.1%로 SPY의 13.9%보다 -5.9% 낮았습니다.
 header:
   overlay_color: "#333"
   show_overlay_excerpt: false
@@ -39,7 +39,7 @@ XYLD의 수익률이 SPY보다 지속적으로 우세하면 상승하고, 반대
 
 성과를 분석하는 전통적인 방법인 수익률과 위험도[^fn_vs_risk]를 살펴봅니다.
 
-**수익률 지표 (CAGR):** XYLD의 CAGR은 8.1%로 SPY의 13.9%보다 -5.8% 낮았습니다. (낮은 수익률)[^fn_vs_comp]
+**수익률 지표 (CAGR):** XYLD의 CAGR은 8.1%로 SPY의 13.9%보다 -5.9% 낮았습니다. (낮은 수익률)[^fn_vs_comp]
 
 **위험도 지표 (표준편차):** XYLD의 표준편차는 13.5%로 SPY의 16.9%보다 -3.4% 낮았습니다. (낮은 위험도)
 

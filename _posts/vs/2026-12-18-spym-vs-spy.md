@@ -79,7 +79,7 @@ SPY<sub>STD</sub>는 표준편차를 맞춘[^fn_vs_weighting] 경우이고, SPY<
 | SPYM | <span style="color: tomato">10.9<small>%</small></span> | 18.2<small>%</small> | 0.60 | -54.5<small>%</small> | -7.0<small>%</small> |
 | SPY | <span style="color: tomato">10.8<small>%</small></span> | 19.1<small>%</small> | 0.56 | -55.2<small>%</small> | -7.2<small>%</small> |
 | SPY<sub>STD</sub> <small>(95%)</small> | <span style="color: tomato">10.4<small>%</small></span> | 18.2<small>%</small> | 0.57 | -53.3<small>%</small> | -6.8<small>%</small> |
-| SPY<sub>MDD</sub> <small>(99%)</small> | <span style="color: tomato">10.7<small>%</small></span> | 18.9<small>%</small> | 0.56 | -54.7<small>%</small> | -7.1<small>%</small> |
+| SPY<sub>MDD</sub> <small>(99%)</small> | <span style="color: tomato">10.7<small>%</small></span> | 18.9<small>%</small> | 0.57 | -54.7<small>%</small> | -7.1<small>%</small> |
 
 
 

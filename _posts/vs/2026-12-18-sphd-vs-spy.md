@@ -77,7 +77,7 @@ SPY<sub>STD</sub>는 표준편차를 맞춘[^fn_vs_weighting] 경우이고, SPY<
 | SPHD | <span style="color: tomato">9.3<small>%</small></span> | 16.1<small>%</small> | 0.58 | -41.4<small>%</small> | -4.6<small>%</small> |
 | SPY | <span style="color: tomato">14.2<small>%</small></span> | 16.8<small>%</small> | 0.85 | -33.7<small>%</small> | -3.6<small>%</small> |
 | SPY<sub>STD</sub> <small>(96%)</small> | <span style="color: tomato">13.7<small>%</small></span> | 16.1<small>%</small> | 0.85 | -32.6<small>%</small> | -3.5<small>%</small> |
-| SPY<sub>MDD</sub> <small>(123%)</small> | <span style="color: tomato">17.2<small>%</small></span> | 20.6<small>%</small> | 0.84 | -40.2<small>%</small> | -4.5<small>%</small> |
+| SPY<sub>MDD</sub> <small>(123%)</small> | <span style="color: tomato">17.3<small>%</small></span> | 20.6<small>%</small> | 0.84 | -40.2<small>%</small> | -4.5<small>%</small> |
 
 
 
@@ -85,7 +85,7 @@ SPY<sub>STD</sub>는 표준편차를 맞춘[^fn_vs_weighting] 경우이고, SPY<
 
 **위험도 지표 (표준편차):** 96% 투자 비중으로 표준편차를 비슷한 수준으로 맞추면, CAGR은 13.7%로 SPHD의 9.3%보다 4.4% 높았습니다. (높은 수익률)
 
-**위험도 지표 (MDD):** 123% 투자 비중으로 하여 MDD를 비슷한 수준으로 맞추면, CAGR은 17.2%로 SPHD의 9.3%보다 7.9% 높았습니다. (높은 수익률)
+**위험도 지표 (MDD):** 123% 투자 비중으로 하여 MDD를 비슷한 수준으로 맞추면, CAGR은 17.3%로 SPHD의 9.3%보다 8.0% 높았습니다. (높은 수익률)
 
 
 
@@ -98,7 +98,7 @@ SPY<sub>STD</sub>는 표준편차를 맞춘[^fn_vs_weighting] 경우이고, SPY<
 지난 14년 1개월간 거치식으로 투자했다고 가정합니다.
 
 SPY의 투자 비중을 조절하여 표준편차나 MDD를 동일하게 맞추면, CAGR이 평균 15.5%인 포트폴리오를 만들 수 있습니다.
-이 포트폴리오는 SPHD의 9.3%보다 6.1% 높았습니다.
+이 포트폴리오는 SPHD의 9.3%보다 6.2% 높았습니다.
 
 ### SPHD &lt; SPY
 {: .text-center}
