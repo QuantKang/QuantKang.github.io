@@ -1,4 +1,4 @@
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------- | -------: | ------: | --------------: | ------------: | ------------: |
-| [XLK](/xlk-vs-qqq/) | <span style="color: tomato">9.6<small>%</small></span> | 26.0<small>%</small> | 0.37 | -82.0<small>%</small> | -34.8<small>%</small> |
+| [XLK](/xlk-vs-qqq/) | <span style="color: tomato">9.6<small>%</small></span> | 26.0<small>%</small> | 0.37 | -82.0<small>%</small> | -34.7<small>%</small> |
 | QQQ | <span style="color: tomato">10.4<small>%</small></span> | 26.9<small>%</small> | 0.39 | -83.0<small>%</small> | -32.2<small>%</small> |
