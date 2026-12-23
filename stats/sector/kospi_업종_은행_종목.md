@@ -5,7 +5,7 @@ excerpt: KOSPI 은행 업종 종목별 시가총액 비중입니다. 종목별�
 header:
   overlay_color: "#800000"
   show_overlay_excerpt: false
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 
@@ -16,9 +16,9 @@ last_modified_at: 2026-12-22
 
 | **종목** | **PER** | **PBR** | **DIV** | **비중** |
 | :------- | ------: | ------: | ------: | -------: |
-| [기업은행](/024110/) | 5.7 | 0.4 | 5.8<small>%</small> | 55.5<small>%</small> |
-| [카카오뱅크](/323410/) | 21.4 | 1.5 | 2.1<small>%</small> | 35.4<small>%</small> |
-| 케이뱅크 | 16.0 | 0.8 | - | 7.9<small>%</small> |
-| 제주은행 | 38.1 | 0.5 | 1.2<small>%</small> | 1.2<small>%</small> |
+| [기업은행](/024110/) | 5.9 | 0.4 | 5.6<small>%</small> | 55.5<small>%</small> |
+| [카카오뱅크](/323410/) | 21.7 | 1.5 | 2.1<small>%</small> | 35.4<small>%</small> |
+| 케이뱅크 | 16.1 | 0.8 | - | 7.9<small>%</small> |
+| 제주은행 | 38.8 | 0.5 | 1.1<small>%</small> | 1.2<small>%</small> |
 
 {% include commons/footnotes.md %}
