@@ -1,4 +1,4 @@
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------- | -------: | ------: | --------------: | ------------: | ------------: |
-| [KODEX 미국빅테크10(H)](/314250-vs-381170/) | <span style="color: tomato">14.5<small>%</small></span> | 29.3<small>%</small> | 0.50 | -49.7<small>%</small> | -12.6<small>%</small> |
-| TIGER 미국테크TOP10 INDXX | <span style="color: tomato">19.5<small>%</small></span> | 24.9<small>%</small> | 0.78 | -40.6<small>%</small> | -9.2<small>%</small> |
+| [KODEX 미국빅테크10(H)](/314250-vs-381170/) | <span style="color: tomato">14.4<small>%</small></span> | 29.3<small>%</small> | 0.49 | -49.7<small>%</small> | -12.6<small>%</small> |
+| TIGER 미국테크TOP10 INDXX | <span style="color: tomato">19.3<small>%</small></span> | 24.9<small>%</small> | 0.78 | -40.6<small>%</small> | -9.2<small>%</small> |
