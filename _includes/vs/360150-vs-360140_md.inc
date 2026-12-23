@@ -1,4 +1,4 @@
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------- | -------: | ------: | --------------: | ------------: | ------------: |
-| [KODEX 코스닥150롱코스피200숏선물](/360150-vs-360140/) | <span style="color: cornflowerblue">-14.8<small>%</small></span> | 26.1<small>%</small> | -0.57 | -76.2<small>%</small> | -24.5<small>%</small> |
-| KODEX 200롱코스닥150숏선물 | <span style="color: tomato">10.5<small>%</small></span> | 26.2<small>%</small> | 0.40 | -38.1<small>%</small> | -17.8<small>%</small> |
+| [KODEX 코스닥150롱코스피200숏선물](/360150-vs-360140/) | <span style="color: cornflowerblue">-15.1<small>%</small></span> | 26.1<small>%</small> | -0.58 | -76.2<small>%</small> | -24.6<small>%</small> |
+| KODEX 200롱코스닥150숏선물 | <span style="color: tomato">10.8<small>%</small></span> | 26.2<small>%</small> | 0.41 | -38.1<small>%</small> | -17.8<small>%</small> |
