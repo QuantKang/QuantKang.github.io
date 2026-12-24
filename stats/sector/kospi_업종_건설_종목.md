@@ -5,7 +5,7 @@ excerpt: KOSPI 건설 업종 종목별 시가총액 비중입니다. 종목별�
 header:
   overlay_color: "#800000"
   show_overlay_excerpt: false
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 
@@ -16,35 +16,35 @@ last_modified_at: 2026-12-23
 
 | **종목** | **PER** | **PBR** | **DIV** | **비중** |
 | :------- | ------: | ------: | ------: | -------: |
-| [현대건설](/000720/) | 27.5 | 1.2 | 0.9<small>%</small> | 34.6<small>%</small> |
-| [대우건설](/047040/) | - | 1.4 | - | 19.3<small>%</small> |
-| GS건설 | 29.9 | 0.6 | 1.6<small>%</small> | 8.4<small>%</small> |
-| [DL이앤씨](/375500/) | 5.9 | 0.4 | 1.7<small>%</small> | 7.8<small>%</small> |
-| [한전KPS](/051600/) | 13.6 | 1.2 | 4.4<small>%</small> | 5.8<small>%</small> |
-| SK이터닉스 | 35.8 | 4.0 | - | 5.1<small>%</small> |
-| HJ중공업 | 22.3 | 1.7 | - | 4.5<small>%</small> |
-| IPARK현대산업개발 | 10.9 | 0.5 | 2.6<small>%</small> | 4.2<small>%</small> |
+| [현대건설](/000720/) | 27.3 | 1.2 | 0.9<small>%</small> | 34.6<small>%</small> |
+| [대우건설](/047040/) | - | 1.5 | - | 19.3<small>%</small> |
+| GS건설 | 30.6 | 0.6 | 1.5<small>%</small> | 8.4<small>%</small> |
+| [DL이앤씨](/375500/) | 5.8 | 0.4 | 1.7<small>%</small> | 7.8<small>%</small> |
+| [한전KPS](/051600/) | 13.5 | 1.2 | 4.4<small>%</small> | 5.8<small>%</small> |
+| SK이터닉스 | 35.7 | 4.0 | - | 5.1<small>%</small> |
+| HJ중공업 | 21.8 | 1.7 | - | 4.5<small>%</small> |
+| IPARK현대산업개발 | 11.0 | 0.5 | 2.6<small>%</small> | 4.2<small>%</small> |
 | 금호건설 | 5.7 | 1.5 | 2.0<small>%</small> | 1.6<small>%</small> |
-| 태영건설 | 6.5 | 0.6 | - | 1.4<small>%</small> |
+| 태영건설 | 6.2 | 0.6 | - | 1.4<small>%</small> |
 | 수산인더스트리 | 5.8 | 0.5 | 4.5<small>%</small> | 0.9<small>%</small> |
 | 코오롱글로벌 | - | 0.3 | 4.7<small>%</small> | 0.7<small>%</small> |
-| 계룡건설 | 2.6 | 0.3 | 2.4<small>%</small> | 0.6<small>%</small> |
-| HDC랩스 | 13.8 | 0.6 | 6.1<small>%</small> | 0.6<small>%</small> |
-| 동아지질 | 13.8 | 1.1 | 3.0<small>%</small> | 0.6<small>%</small> |
-| 동부건설 | 3.2 | 0.3 | 4.2<small>%</small> | 0.5<small>%</small> |
+| 계룡건설 | 2.5 | 0.3 | 2.4<small>%</small> | 0.6<small>%</small> |
+| HDC랩스 | 13.9 | 0.6 | 6.0<small>%</small> | 0.6<small>%</small> |
+| 동아지질 | 13.7 | 1.1 | 3.0<small>%</small> | 0.6<small>%</small> |
+| 동부건설 | 3.1 | 0.3 | 4.3<small>%</small> | 0.5<small>%</small> |
 | 한신공영 | 2.4 | 0.2 | 1.2<small>%</small> | 0.4<small>%</small> |
-| 진흥기업 | - | 0.3 | - | 0.3<small>%</small> |
-| HS화성 | 3.8 | 0.2 | 6.8<small>%</small> | 0.3<small>%</small> |
+| 진흥기업 | - | 0.4 | - | 0.3<small>%</small> |
+| HS화성 | 3.9 | 0.2 | 6.6<small>%</small> | 0.3<small>%</small> |
 | DL이앤씨2우(전환) | - | - | 2.5<small>%</small> | 0.3<small>%</small> |
 | 까뮤이앤씨 | 3.9 | 0.7 | 2.3<small>%</small> | 0.3<small>%</small> |
 | HL D&I | 10.8 | 0.2 | - | 0.3<small>%</small> |
-| 일성건설 | 24.6 | 0.9 | - | 0.2<small>%</small> |
+| 일성건설 | 24.4 | 0.9 | - | 0.2<small>%</small> |
 | 삼부토건 | - | - | - | 0.2<small>%</small> |
-| 남광토건 | 14.3 | 0.6 | - | 0.2<small>%</small> |
+| 남광토건 | 14.4 | 0.6 | - | 0.2<small>%</small> |
 | 삼호개발 | 3.8 | 0.3 | 6.3<small>%</small> | 0.2<small>%</small> |
 | 현대건설우 | - | - | 1.9<small>%</small> | 0.2<small>%</small> |
 | 범양건영 | - | - | - | 0.2<small>%</small> |
-| DL이앤씨우 | - | - | 4.8<small>%</small> | 0.2<small>%</small> |
+| DL이앤씨우 | - | - | 4.7<small>%</small> | 0.2<small>%</small> |
 | 에쓰씨엔지니어링 | - | 0.8 | - | 0.1<small>%</small> |
 | 우진아이엔에스 | 3.4 | 0.3 | 4.0<small>%</small> | 0.1<small>%</small> |
 | 코오롱글로벌우 | - | - | 4.2<small>%</small> | 0.0<small>%</small> |
