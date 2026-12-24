@@ -5,7 +5,7 @@ excerpt: KOSPI IT서비스 업종 종목별 시가총액 비중입니다. 종목
 header:
   overlay_color: "#800000"
   show_overlay_excerpt: false
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 
@@ -16,30 +16,30 @@ last_modified_at: 2026-12-23
 
 | **종목** | **PER** | **PBR** | **DIV** | **비중** |
 | :------- | ------: | ------: | ------: | -------: |
-| [NAVER](/035420/) | 12.1 | 0.8 | 1.7<small>%</small> | 30.2<small>%</small> |
-| [삼성에스디에스](/018260/) | 29.5 | 2.3 | 1.1<small>%</small> | 15.3<small>%</small> |
-| [카카오](/035720/) | 27.5 | 1.2 | 0.2<small>%</small> | 13.7<small>%</small> |
-| [현대오토에버](/307950/) | 68.8 | 6.8 | 0.4<small>%</small> | 10.6<small>%</small> |
-| [크래프톤](/259960/) | 12.2 | 1.3 | 1.1<small>%</small> | 8.9<small>%</small> |
-| [LG씨엔에스](/064400/) | 21.5 | 3.2 | 1.9<small>%</small> | 6.0<small>%</small> |
-| [NC](/036570/) | 10.3 | 1.1 | 0.6<small>%</small> | 4.2<small>%</small> |
-| [넷마블](/251270/) | 11.6 | 0.5 | 2.8<small>%</small> | 2.7<small>%</small> |
-| NHN | 71.4 | 1.5 | 0.7<small>%</small> | 2.1<small>%</small> |
-| 시프트업 | 8.9 | 1.8 | - | 1.6<small>%</small> |
+| [NAVER](/035420/) | 12.2 | 0.9 | 1.7<small>%</small> | 30.2<small>%</small> |
+| [삼성에스디에스](/018260/) | 31.2 | 2.4 | 1.0<small>%</small> | 15.3<small>%</small> |
+| [카카오](/035720/) | 27.6 | 1.2 | 0.2<small>%</small> | 13.7<small>%</small> |
+| [현대오토에버](/307950/) | 75.1 | 7.4 | 0.4<small>%</small> | 10.6<small>%</small> |
+| [크래프톤](/259960/) | 12.0 | 1.2 | 1.1<small>%</small> | 8.9<small>%</small> |
+| [LG씨엔에스](/064400/) | 23.0 | 3.5 | 1.8<small>%</small> | 6.0<small>%</small> |
+| [NC](/036570/) | 10.2 | 1.1 | 0.6<small>%</small> | 4.2<small>%</small> |
+| [넷마블](/251270/) | 11.5 | 0.5 | 2.8<small>%</small> | 2.7<small>%</small> |
+| NHN | 75.2 | 1.6 | 0.7<small>%</small> | 2.1<small>%</small> |
+| 시프트업 | 8.8 | 1.8 | - | 1.6<small>%</small> |
 | 다우기술 | 3.5 | 0.5 | 4.4<small>%</small> | 1.5<small>%</small> |
-| [더블유게임즈](/192080/) | 9.5 | 1.0 | 1.9<small>%</small> | 1.1<small>%</small> |
-| NICE평가정보 | 14.0 | 2.3 | 2.8<small>%</small> | 0.8<small>%</small> |
-| DB | 9.4 | 1.0 | - | 0.3<small>%</small> |
-| 롯데이노베이트 | 29.8 | 0.7 | 3.6<small>%</small> | 0.2<small>%</small> |
-| YG PLUS | 9.1 | 1.1 | 0.9<small>%</small> | 0.2<small>%</small> |
-| 신세계 I&C | 7.8 | 0.5 | 3.3<small>%</small> | 0.2<small>%</small> |
+| [더블유게임즈](/192080/) | 9.3 | 1.0 | 1.9<small>%</small> | 1.1<small>%</small> |
+| NICE평가정보 | 13.8 | 2.3 | 2.8<small>%</small> | 0.8<small>%</small> |
+| DB | 10.2 | 1.1 | - | 0.3<small>%</small> |
+| 롯데이노베이트 | 30.2 | 0.7 | 3.5<small>%</small> | 0.2<small>%</small> |
+| YG PLUS | 8.8 | 1.1 | 1.0<small>%</small> | 0.2<small>%</small> |
+| 신세계 I&C | 8.1 | 0.5 | 3.2<small>%</small> | 0.2<small>%</small> |
 | 키다리스튜디오 | 23.5 | 0.8 | - | 0.1<small>%</small> |
-| 텔코웨어 | 11.8 | 0.7 | 4.5<small>%</small> | 0.1<small>%</small> |
-| 아시아나IDT | 9.9 | 0.7 | 4.5<small>%</small> | 0.1<small>%</small> |
+| 텔코웨어 | 11.9 | 0.7 | 4.5<small>%</small> | 0.1<small>%</small> |
+| 아시아나IDT | 9.8 | 0.7 | 4.5<small>%</small> | 0.1<small>%</small> |
 | KTcs | 4.2 | 0.5 | 3.9<small>%</small> | 0.1<small>%</small> |
 | KTis | 2.3 | 0.3 | 5.1<small>%</small> | 0.1<small>%</small> |
 | 아이티센씨티에스 | 1.4 | 0.3 | - | 0.1<small>%</small> |
-| 유엔젤 | 11.2 | 0.8 | 2.5<small>%</small> | 0.1<small>%</small> |
+| 유엔젤 | 10.9 | 0.8 | 2.6<small>%</small> | 0.1<small>%</small> |
 | 미래아이앤지 | - | 0.5 | - | 0.0<small>%</small> |
 
 {% include commons/footnotes.md %}
