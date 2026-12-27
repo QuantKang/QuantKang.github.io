@@ -2,7 +2,7 @@
 title: 오렌시자사과의 티스토리 최근 글 목록
 header:
   overlay_image: "/assets/images/report.jpg"
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 excerpt: 오렌시자사과의 티스토리에서 최근 작성한 글 50건을 정리한 목록입니다. 
 ##toc: true
 toc_sticky: false
@@ -17,6 +17,9 @@ categories:
 
 
 ## 최근 글 50건
+### [엉뚱만화 1~5 (신비한 고대 항아리 외 4편)](https://kongdori.tistory.com/876) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-26 · 엉뚱만화</sup>
+네이버 블로그에서 연재하고 있는 오렌지사과의 엉뚱만화 1 ~ 5편입니다. 제목이나 썸네일을 클릭하면 해당 편을 보실 수 있습니다. 재미있게 보세요. 1. 신비한 고대 항아리 2. 오늘의 인기 가수 3.
+
 ### [투자만화 6~10 (ETF 매도의 실효 세율 (양도소득) 외 4편)](https://kongdori.tistory.com/875) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-24 · 주식투자</sup>
 네이버 블로그에서 연재하고 있는 오렌지사과의 투자만화 6 ~ 10편입니다. 제목이나 썸네일을 클릭하면 해당 편을 보실 수 있습니다. 각 편에는 만화 내용을 자세히 해설한 글 또는 영상 링크가 포함되어 있습니다.
 
@@ -29,10 +32,10 @@ categories:
 ### [커버드콜에 대해 알고 투자한다는 착각 3. 공은 얼마나 멀리 날아갈까? 직관과 실제의 괴리](https://kongdori.tistory.com/872) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-09 · 주식투자</sup>
 지난 두 편의 글을 통해 커버드콜을 안다는 것이 무엇을 의미하는지 살펴보았습니다. 커버드콜과 기초자산 중 무엇이 본인의 투자 목적에 더 적합한지 판단하는 데 필요한 정보를 충분히 보유한 상태를 안다고 정의할 수 있습니다.
 
+{% include /commons/ads/adsense.html %}
+
 ### [커버드콜에 대해 알고 투자한다는 착각 2. 세일즈맨은 자동차에 대해 충분히 알고 있을까?](https://kongdori.tistory.com/871) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-08 · 주식투자</sup>
 지난 글에서는 1985년에 자동차 매장을 방문한 갑돌이가 수동변속기 차량과 자동변속기 차량 중 무엇을 선택할지 고민하는 사례를 통해, 커버드콜에 대해 충분히 알고 있다는 것이 무엇을 의미하는지 살펴보았습니다.
-
-{% include /commons/ads/adsense.html %}
 
 ### [커버드콜에 대해 알고 투자한다는 착각 1. 수동변속기와 자동변속기](https://kongdori.tistory.com/870) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-06 · 주식투자</sup>
 커버드콜과 기초자산을 비교 분석하여 장기 투자 시 기초자산이 유리할 가능성이 높다는 글을 올리면 자주 보이는 반론성 댓글 유형이 있습니다. 나는 커버드콜에 대해 충분히 이해하고 투자하고 있습니다.
@@ -61,10 +64,10 @@ KODEX 미국배당다우존스타겟커버드콜(483290) 또는 기초자산인 
 ### [TIGER 미국배당다우존스타겟커버드콜2호, 월 300만원 현금 흐름을 만들려면? (vs TIGER 미국배당다우존스, 30년 거치식&middot;적립식)](https://kongdori.tistory.com/862) <sup style="font-weight: normal; font-size: 0.7em;">2026-10-10 · 주식투자</sup>
 TIGER 미국배당다우존스타겟커버드콜2호(458760) 또는 기초자산인 TIGER 미국배당다우존스(458730)에 30년간 거치식 또는 적립식으로 장기 투자하고, 은퇴 후 월 300만원의 현금 흐름을 만들고자 한다면 필요한 투자금은 얼마일까요?
 
+{% include /commons/ads/adsense.html %}
+
 ### [TIGER 미국배당다우존스타겟커버드콜1호, 월 300만원 현금 흐름을 만들려면? (vs TIGER 미국배당다우존스, 30년 거치식&middot;적립식)](https://kongdori.tistory.com/861) <sup style="font-weight: normal; font-size: 0.7em;">2026-10-09 · 주식투자</sup>
 TIGER 미국배당다우존스타겟커버드콜1호(458750) 또는 기초자산인 TIGER 미국배당다우존스(458730)에 30년간 거치식 또는 적립식으로 장기 투자하고, 은퇴 후 월 300만원의 현금 흐름을 만들고자 한다면 필요한 투자금은 얼마일까요?
-
-{% include /commons/ads/adsense.html %}
 
 ### [QYLD, 월 300만원 현금 흐름을 만들려면? (vs QQQ, 30년 거치식&middot;적립식)](https://kongdori.tistory.com/860) <sup style="font-weight: normal; font-size: 0.7em;">2026-10-08 · 주식투자</sup>
 QYLD 또는 기초자산인 QQQ에 30년간 거치식 또는 적립식으로 장기 투자하고, 은퇴 후 월 300만원의 현금 흐름을 만들고자 한다면 필요한 투자금은 얼마일까요? 실질 CAGR이 매년 일정하게 유지된다는 단순한 가정하에 시뮬레이션 결과를 살펴봅니다.
@@ -93,10 +96,10 @@ RISE 200위클리커버드콜(475720) 또는 기초자산인 KODEX 200(069500)�
 ### [TIGER 200타겟위클리커버드콜, 월 300만원 현금 흐름을 만들려면? (vs KODEX 200, 30년 거치식&middot;적립식)](https://kongdori.tistory.com/852) <sup style="font-weight: normal; font-size: 0.7em;">2026-09-30 · 주식투자</sup>
 TIGER 200타겟위클리커버드콜(0104N0) 또는 기초자산인 KODEX 200(069500)에 30년간 거치식 또는 적립식으로 장기 투자하고, 은퇴 후 월 300만원의 현금 흐름을 만들고자 한다면 필요한 투자금은 얼마일까요?
 
+{% include /commons/ads/adsense.html %}
+
 ### [KODEX 200타겟위클리커버드콜, 월 300만원 현금 흐름을 만들려면? (vs KODEX 200, 30년 거치식&middot;적립식)](https://kongdori.tistory.com/851) <sup style="font-weight: normal; font-size: 0.7em;">2026-09-29 · 주식투자</sup>
 KODEX 200타겟위클리커버드콜(498400) 또는 기초자산인 KODEX 200(069500)에 30년간 거치식 또는 적립식으로 장기 투자하고, 은퇴 후 월 300만원의 현금 흐름을 만들고자 한다면 필요한 투자금은 얼마일까요?
-
-{% include /commons/ads/adsense.html %}
 
 ### [일드맥스 초고배당 커버드콜로 현금 흐름을 만들었다면? (TSLY, NVDY, PLTY, CONY, MSTY, AMDY)](https://kongdori.tistory.com/850) <sup style="font-weight: normal; font-size: 0.7em;">2026-09-28 · 주식투자</sup>
 일드맥스(YieldMax)는 개별 종목을 기반으로 초고배당을 하는 커버드콜 ETF를 여럿 운용합니다. 예를 들어 TSLY(YieldMax TSLA Option Income Strategy ETF)는 TSLA(테슬라)를 기초자산으로 하는 커버드콜로 2026년 8월 기준 연 50% 수준의 높은 분배율을 보이고 있습니다.
@@ -125,10 +128,10 @@ KODEX 200타겟위클리커버드콜(498400) 또는 기초자산인 KODEX 200(06
 ### [\[국내 ETF 시황\] 개인 순매수&middot;순매도 TOP 5 (2026-08-21, 일일&middot;5거래일)](https://kongdori.tistory.com/841) <sup style="font-weight: normal; font-size: 0.7em;">2026-08-21 · 주식투자/일일 시황</sup>
 국내 상장 ETF를 대상으로 개인 투자자의 일일 및 5거래일 순매수·순매도 상위 5개 ETF를 정리했습니다. ​ 대표 ETF의 수익률과 시장 전체 투자 주체별 순매수 금액도 함께 제공하여 시장의 전반적인 흐름을 한눈에 확인할 수 있도록 매일 업데이트합니다.
 
+{% include /commons/ads/adsense.html %}
+
 ### [\[액티브 ETF\] 신규 편입&middot;편출 종목, 비중 변동 (2026-08-21, 일일)](https://kongdori.tistory.com/840) <sup style="font-weight: normal; font-size: 0.7em;">2026-08-21 · 주식투자/액티브 ETF 포트폴리오 추적</sup>
 액티브 ETF의 구성내역(PDF; Portfolio Deposit File)을 기준으로 일일 신규 편입·편출 종목 및 주요 비중 변동을 정리합니다. ​PDF 기준일: 2026년 8월 21일 (2026년 8월 20일 대비) PDF의 기준일은 전거래일입니다.
-
-{% include /commons/ads/adsense.html %}
 
 ### [\[국내 ETF 시황\] 개인 순매수&middot;순매도 TOP 5 (2026-08-20, 일일&middot;5거래일)](https://kongdori.tistory.com/839) <sup style="font-weight: normal; font-size: 0.7em;">2026-08-20 · 주식투자/일일 시황</sup>
 국내 상장 ETF를 대상으로 개인 투자자의 일일 및 5거래일 순매수·순매도 상위 5개 ETF를 정리했습니다. ​대표 ETF의 수익률과 시장 전체 투자 주체별 순매수 금액도 함께 제공하여 시장의 전반적인 흐름을 한눈에 확인할 수 있도록 매일 업데이트합니다.
@@ -157,10 +160,10 @@ KODEX 200타겟위클리커버드콜(498400) 또는 기초자산인 KODEX 200(06
 ### [17. 투자 목표에 따라 달라지는 자산의 선택 \[투자와 데이터\]](https://kongdori.tistory.com/831) <sup style="font-weight: normal; font-size: 0.7em;">2026-02-27 · 주식투자</sup>
 투자자는 저마다의 투자 목적을 가지고 있습니다. 예를 들어 은퇴 후 생활비 마련이 목적일 수 있습니다. 이를 수치와 기간으로 구체화하면 비로소 투자 목표가 됩니다. 20년간 적립식으로 투자하여 3억원의 은퇴 자금을 마련한다.
 
+{% include /commons/ads/adsense.html %}
+
 ### [16. 주식 거래는 부동산 거래와 어떻게 다를까? (증거금, 미수금) \[투자와 데이터\]](https://kongdori.tistory.com/830) <sup style="font-weight: normal; font-size: 0.7em;">2026-02-26 · 주식투자</sup>
 주식 투자를 처음 시작하면 이해하기 어려운 개념들이 등장합니다. 대표적으로 증거금과 미수금이 그렇습니다. 또한 배당 기준일 직전에 주식을 매수했는데도 정작 배당금을 받지 못하는 경우가 생겨 의문이 들기도 합니다.
-
-{% include /commons/ads/adsense.html %}
 
 ### [15. ETF는 언제 리밸런싱 할까? \[투자와 데이터\]](https://kongdori.tistory.com/829) <sup style="font-weight: normal; font-size: 0.7em;">2026-02-25 · 주식투자</sup>
 ETF는 저렴한 비용으로 복수 종목에 분산 투자할 수 있는 상품입니다. 시가총액 가중 방식의 지수를 추종하는 패시브(passive) ETF는 개별 종목을 시가총액 비율대로 편입합니다.
@@ -173,9 +176,6 @@ ETF는 저렴한 비용으로 복수 종목에 분산 투자할 수 있는 상�
 
 ### [12. 장기 투자에서 연 1% 수익률 차이의 의미 \[투자와 데이터\]](https://kongdori.tistory.com/826) <sup style="font-weight: normal; font-size: 0.7em;">2026-02-22 · 주식투자</sup>
 투자 입문서에서 절세 계좌를 활용하고 비용이 낮은 상품을 고르라고 강조하는 이유는 단순합니다. 장기 투자에서 발생하는 작은 수익률 차이는 시간이 지날수록 거대한 격차로 증폭되기 때문입니다.
-
-### [11. ETF 보수(수수료)는 언제 내는 것일까? \[투자와 데이터\]](https://kongdori.tistory.com/825) <sup style="font-weight: normal; font-size: 0.7em;">2026-02-21 · 주식투자</sup>
-ETF는 낮은 수수료를 강점으로 내세웁니다. S&P 500을 추종하는 상품 중에는 연 0.01% 수준의 파격적인 보수를 제시하는 경우도 있습니다. 그런데 ETF를 보유하면서 자산운용사로부터 직접 비용을 청구 받은 적이 있으신가요?
 
 
 
