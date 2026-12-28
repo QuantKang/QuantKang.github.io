@@ -5,7 +5,7 @@ excerpt: KOSPI 의료정밀기기 업종 종목별 시가총액 비중입니다.
 header:
   overlay_color: "#800000"
   show_overlay_excerpt: false
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
 
@@ -16,13 +16,13 @@ last_modified_at: 2026-12-24
 
 | **종목** | **PER** | **PBR** | **DIV** | **비중** |
 | :------- | ------: | ------: | ------: | -------: |
-| 케이씨텍 | 42.8 | 4.3 | 0.4<small>%</small> | 33.0<small>%</small> |
+| 케이씨텍 | 40.9 | 4.1 | 0.4<small>%</small> | 33.0<small>%</small> |
 | [에스디바이오센서](/137310/) | - | 0.3 | 3.2<small>%</small> | 18.6<small>%</small> |
-| 디아이 | 152.3 | 4.8 | 0.8<small>%</small> | 17.2<small>%</small> |
-| 케이씨 | 14.1 | 0.7 | 0.8<small>%</small> | 9.8<small>%</small> |
-| 덴티움 | 23.6 | 0.7 | 1.3<small>%</small> | 8.2<small>%</small> |
-| 우진 | 22.5 | 1.0 | 3.0<small>%</small> | 6.3<small>%</small> |
-| 미래산업 | 12.2 | 1.1 | - | 5.6<small>%</small> |
+| 디아이 | 146.9 | 4.6 | 0.9<small>%</small> | 17.2<small>%</small> |
+| 케이씨 | 13.6 | 0.7 | 0.8<small>%</small> | 9.8<small>%</small> |
+| 덴티움 | 23.5 | 0.7 | 1.3<small>%</small> | 8.2<small>%</small> |
+| 우진 | 22.1 | 1.0 | 3.1<small>%</small> | 6.3<small>%</small> |
+| 미래산업 | 12.0 | 1.0 | - | 5.6<small>%</small> |
 | 한컴라이프케어 | - | 0.3 | - | 1.3<small>%</small> |
 
 {% include commons/footnotes.md %}
