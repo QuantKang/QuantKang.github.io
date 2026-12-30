@@ -5,7 +5,7 @@ excerpt: KOSDAQ 전기가스수도 업종 종목별 시가총액 비중입니다
 header:
   overlay_color: "#800000"
   show_overlay_excerpt: false
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 
@@ -16,7 +16,7 @@ last_modified_at: 2026-12-29
 
 | **종목** | **PER** | **PBR** | **DIV** | **비중** |
 | :------- | ------: | ------: | ------: | -------: |
-| 덕양에너젠 | 28.3 | 3.0 | - | 75.2<small>%</small> |
+| 덕양에너젠 | 28.4 | 3.0 | - | 75.2<small>%</small> |
 | 지에스이 | 12.8 | 0.5 | 2.4<small>%</small> | 18.3<small>%</small> |
 | 에이전트AI | - | 0.2 | - | 6.5<small>%</small> |
 
