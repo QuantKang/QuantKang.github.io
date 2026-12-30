@@ -5,7 +5,7 @@ excerpt: KOSDAQ 기타제조 업종 종목별 시가총액 비중입니다. 종�
 header:
   overlay_color: "#800000"
   show_overlay_excerpt: false
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 
@@ -17,19 +17,19 @@ last_modified_at: 2026-12-29
 | **종목** | **PER** | **PBR** | **DIV** | **비중** |
 | :------- | ------: | ------: | ------: | -------: |
 | 에이스침대 | 5.6 | 0.4 | 7.7<small>%</small> | 32.9<small>%</small> |
-| 슈피겐코리아 | 7.5 | 0.4 | 3.9<small>%</small> | 16.0<small>%</small> |
-| 노바텍 | 7.1 | 0.8 | 21.5<small>%</small> | 11.1<small>%</small> |
+| 슈피겐코리아 | 7.6 | 0.4 | 3.9<small>%</small> | 16.0<small>%</small> |
+| 노바텍 | 6.8 | 0.8 | 22.4<small>%</small> | 11.1<small>%</small> |
 | 에이럭스 | - | 2.0 | - | 10.1<small>%</small> |
 | 엔바이오니아 | - | 0.9 | - | 4.7<small>%</small> |
-| 엑스플러스 | - | 1.1 | - | 3.8<small>%</small> |
-| 제이에스티나 | 13.7 | 0.6 | 5.8<small>%</small> | 3.2<small>%</small> |
-| 휴엠앤씨 | 16.3 | 0.6 | 7.7<small>%</small> | 3.0<small>%</small> |
-| 피코그램 | - | 0.5 | 8.8<small>%</small> | 2.6<small>%</small> |
-| 세니젠 | - | 6.7 | - | 2.6<small>%</small> |
+| 엑스플러스 | - | 1.2 | - | 3.8<small>%</small> |
+| 제이에스티나 | 14.3 | 0.6 | 5.6<small>%</small> | 3.2<small>%</small> |
+| 휴엠앤씨 | 16.1 | 0.6 | 7.8<small>%</small> | 3.0<small>%</small> |
+| 피코그램 | - | 0.5 | 8.6<small>%</small> | 2.6<small>%</small> |
+| 세니젠 | - | 6.8 | - | 2.6<small>%</small> |
 | 꿈비 | - | 0.5 | - | 2.6<small>%</small> |
-| 삼진엘앤디 | - | 0.5 | - | 2.2<small>%</small> |
+| 삼진엘앤디 | - | 0.4 | - | 2.2<small>%</small> |
 | 듀오백 | - | 0.5 | - | 1.8<small>%</small> |
 | 리튬포어스 | - | 0.5 | - | 1.8<small>%</small> |
-| 브이씨 | - | 0.5 | - | 1.7<small>%</small> |
+| 브이씨 | - | 0.4 | - | 1.7<small>%</small> |
 
 {% include commons/footnotes.md %}
