@@ -2,7 +2,7 @@
 title: 오렌지사과의 네이버 블로그 최근 글 목록
 header:
   overlay_image: "/assets/images/report.jpg"
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 excerpt: 오렌지사과의 네이버 블로그에서 최근 작성한 글 50건을 정리한 목록입니다. 
 ##toc: true
 toc_sticky: false
@@ -18,22 +18,28 @@ categories:
 
 
 ## 최근 글 50건
+### [\[투자만화 16\] 커버드콜 프리미엄은 수익일까?](https://m.blog.naver.com/onuri2005/224522824978) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-30 · 투자만화</sup>
+커버드콜 ETF가 콜옵션을 매도하면 프리미엄 명목으로 현금이 들어옵니다. 커버드콜은 프리미엄으로 분배를 하기에 프리미엄을 수익으로 오해하기 쉽습니다. 커버드콜이 콜옵션을 매도하여 받은 프리미엄은 수익이 아닙니다.
+
+### [\[엉뚱만화 8\] 고대 문명의 멸망 원인](https://m.blog.naver.com/onuri2005/224531434787) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-29 · 엉뚱만화</sup>
+엉뚱만화 전체 목록, 이전 편과 다음 편 (썸네일 클릭으로 보실 수 있습니다)
+
 ### [\[투자만화 15\] 자산배분 ETF의 절세 효과](https://m.blog.naver.com/onuri2005/224522785765) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-29 · 투자만화</sup>
 일반 과세 계좌에서 자산 배분 ETF로 투자하면, 개별 ETF에 투자하는 경우 대비 과세 이연이나 절세 효과가 나타날 수 있습니다. 자산배분 ETF는 ETF내에서 손익통산(손익상계) 되며, 상황에 따라서는 개별 ETF 투자에 대비 절세 효과가 발생합니다.
 
-### [\[엉뚱만화 7\] 고대 신전](https://m.blog.naver.com/onuri2005/224527589871) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-28 · 엉뚱만화</sup>
+### [\[엉뚱만화 7\] 고대 신전의 비밀](https://m.blog.naver.com/onuri2005/224527589871) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-28 · 엉뚱만화</sup>
 엉뚱만화 전체 목록, 이전 편과 다음 편 (썸네일 클릭으로 보실 수 있습니다)
 
 ### [\[투자만화 14\] ETF 배당소득세의 함정](https://m.blog.naver.com/onuri2005/224522743872) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-28 · 투자만화</sup>
 배당소득세의 특성 중 하나는 마이너스(-) 개념이 없다는 것입니다. 이로 인해 일반 과세 계좌에서 투자할 때, 투자자 입장에서 불합리한 상황이 나타날 수 있습니다. 일반 과세 계좌에서 손익이 상계되지 않는 배당소득세의 특성을 설명하기 위한 가상의 시나리오입니다.
+
+{% include /commons/ads/adsense.html %}
 
 ### [TIGER 미국3개지수액티브 5. 샤프 비율로 자산배분 비중을 결정하면 어떤 효과가 날까?](https://m.blog.naver.com/onuri2005/224532343525) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-27 · 주식투자</sup>
 지난 글에서는 포트폴리오 최적화란 무엇인지 알아보고, TIGER 미국3개지수액티브(0273T0)가 자산배분 비중을 결정하는 데 활용한 샤프 비율(Sharpe Ratio)에 대해 살펴보았습니다.
 
 ### [\[투자만화 13\] 커버드콜 절대 방어 3. 비교할 수 없습니다](https://m.blog.naver.com/onuri2005/224522684508) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-27 · 투자만화</sup>
 커버드콜 장기 투자가 기초자산 대비 불리할 수 있는 이유를 데이터와 함께 차근차근 설명하면 어떻게 될까요? ※ 오른쪽 말풍선을 먼저 보면 됩니다. 커버드콜 장기 투자를 권하는 콘텐츠의 논리는 대략 다음의 순서로 흐를 수 있습니다.
-
-{% include /commons/ads/adsense.html %}
 
 ### [\[엉뚱만화 6\] 물가가 가장 쌌던 시기](https://m.blog.naver.com/onuri2005/224527586818) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-26 · 엉뚱만화</sup>
 엉뚱만화 전체 목록, 이전 편과 다음 편 (썸네일 클릭으로 보실 수 있습니다)
@@ -59,13 +65,13 @@ categories:
 ### [\[투자만화 9\] 편안한 커버드콜 (현금 흐름 편)](https://m.blog.naver.com/onuri2005/224522539078) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-23 · 투자만화</sup>
 커버드콜에 투자하고 분배금으로 현금 흐름을 만들면 보유 주수가 유지되어 마음이 편할거라 생각할 수 있습니다. 상장 후 크게 상승했다 하락한 SOL 200타겟위클리커버드콜(0167B0)과 기초자산인 KODEX 200TR(278530)로 동일 현금 흐름을 만든 경우를 비교해 봅니다.
 
+{% include /commons/ads/adsense.html %}
+
 ### [\[엉뚱만화 4\] 안드로이드 운전사](https://m.blog.naver.com/onuri2005/224519957524) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-22 · 엉뚱만화</sup>
 엉뚱만화 전체 목록, 이전 편과 다음 편 (썸네일 클릭으로 보실 수 있습니다)
 
 ### [오렌지사과의 엉뚱만화 \[전체 목록\]](https://m.blog.naver.com/onuri2005/224526606700) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-22 · 엉뚱만화</sup>
 이런저런 상상을 만화로 만든 오렌지사과의 엉뚱만화 전체 목록입니다. 공개된 만화는 각 편의 썸네일을 클릭하면 보실 수 있습니다. 1 ~ 10편 11 ~ 20편
-
-{% include /commons/ads/adsense.html %}
 
 ### [\[투자만화 8\] 편안한 커버드콜 (분배금 재투자 편)](https://m.blog.naver.com/onuri2005/224522534490) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-22 · 투자만화</sup>
 자산을 불리기 위해 커버드콜에 장기 투자하면서 받은 분배금은 재투자할 수 있습니다. 투자 과정에서 주식수가 꾸준히 늘어나기에 마음 편한 투자가 될거라 기대할 수 있습니다. 상장 후 크게 상승했다 하락한 SOL 200타겟위클리커버드콜(0167B0)을 기초자산인 KODEX 200TR(278530)과 비교해봅니다.
@@ -91,13 +97,13 @@ KB자산운용의 RISE 200위클리커버드콜(475720)은 코스피 200 지수 
 ### [\[투자만화 4\] 분배금과 분배금 재투자](https://m.blog.naver.com/onuri2005/224520544724) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-19 · 투자만화</sup>
 ETF가 분배금을 지급하면 그만큼 분배락이 발생합니다. 또한 세금이 부과될 수도 있습니다. 많은 분배금가 작은 분배금은 계좌에 어떤 영향을 미칠까요? ※ 일반 과세 계좌에서 투자 시 분배금에 대해 전액 과세될 수 있는 해외 ETF를 가정했습니다.
 
+{% include /commons/ads/adsense.html %}
+
 ### [개인이 가장 많이 산 국내 ETF TOP 7 + 주간 수익률 TOP 7 \| 2026년 12월 2주차 (+4주간)](https://m.blog.naver.com/onuri2005/224521949515) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-18 · 주간 ETF 시황</sup>
 2026년 12월 2주차 기준, 개인 투자자가 가장 많이 순매수한 국내 상장 ETF TOP 7을 정리했습니다. KRX 데이터를 기반으로 개인 누적 순매수 금액 기준으로 집계한 주간 ETF 순위입니다.
 
 ### [\[투자만화 3\] 커버드콜 장기 투자](https://m.blog.naver.com/onuri2005/224520491092) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-18 · 투자만화</sup>
 기초자산보다 낮은 수익률 경향을 보이는 커버드콜에 장기 투자하면 어떻게 될까요? KODEX 200타겟위클리커버드콜(498400)과 기초자산인 KODEX 200(069500)을 사례로 비교해 봅니다.
-
-{% include /commons/ads/adsense.html %}
 
 ### [\[투자만화 2\] 마음 편한 커버드콜 투자!](https://m.blog.naver.com/onuri2005/224520449690) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-18 · 투자만화</sup>
 커버드콜은 하락장에서도 꾸준히 분배금이 나오니 투자에 있어 마음이 편하다고 생각할 수 있습니다. 그렇다면, 기초자산이 하락장과 상승장을 거쳐 본래 가격이 되면 커버드콜은 여전히 마음 편한 상태일까요?
@@ -123,13 +129,13 @@ ETF가 분배금을 지급하면 그만큼 분배락이 발생합니다. 또한 
 ### [KODEX 200타겟위클리커버드콜, 장기 투자하면 어떻게 될까? (은퇴·거치식·적립식·내 집 마련 등)](https://m.blog.naver.com/onuri2005/224515925406) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-14 · 주식투자</sup>
 삼성자산운용의 KODEX 200타겟위클리커버드콜(498400)은 코스피 200 지수 편입 종목을 기초자산으로 보유하면서 코스피 200 위클리 콜옵션을 매도하는 커버드콜입니다. 프리미엄으로 연환산 15% 추가 분배를 목표로 콜옵션 매도 비중을 조절합니다.
 
+{% include /commons/ads/adsense.html %}
+
 ### [KODEX 미국배당다우존스타겟커버드콜, 장기 투자하면 어떻게 될까? (은퇴·적립식·내 집 마련 등)](https://m.blog.naver.com/onuri2005/224514626662) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-13 · 주식투자</sup>
 삼성자산운용의 KODEX 미국배당다우존스타겟커버드콜(483290)은 미국배당다우존스 지수 편입 종목을 기초자산으로 보유하면서 S&P 500 먼슬리 콜옵션을 매도하는 커버드콜입니다. 프리미엄으로 연환산 10%를 추가 분배를 목표로 콜옵션 매도 비중을 조절합니다.
 
 ### [커버드콜 vs 기초자산 동일 현금 흐름 비교 (해외 주식 기반 국내 상장) \[26-11 업데이트, TIGER 미국S&P500타겟데일리커버드콜 외 2종\]](https://m.blog.naver.com/onuri2005/224512523875) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-12 · 주식투자</sup>
 해외 주식 기반 국내 상장 커버드콜과 기초자산의 공통 상장 기간에 대해 비과세 배당 재투자(TR) 및 동일 세후 현금 흐름 후 잔여 자산 변화를 다각도로 정리한 네프콘 채널 『데이터로 이해하는 투자』의 콘텐츠 업데이트 목록입니다.
-
-{% include /commons/ads/adsense.html %}
 
 ### [개인이 가장 많이 산 국내 ETF TOP 7 + 주간 수익률 TOP 7 \| 2026년 12월 1주차 (+4주간)](https://m.blog.naver.com/onuri2005/224512610324) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-11 · 주간 ETF 시황</sup>
 2026년 12월 1주차 기준, 개인 투자자가 가장 많이 순매수한 국내 상장 ETF TOP 7을 정리했습니다. KRX 데이터를 기반으로 개인 누적 순매수 금액 기준으로 집계한 주간 ETF 순위입니다.
@@ -155,13 +161,13 @@ ETF가 분배금을 지급하면 그만큼 분배락이 발생합니다. 또한 
 ### [주식에 투자하고 현금 흐름을 만들면? 수익률 순서 위험 (은퇴의 수학 7)](https://m.blog.naver.com/onuri2005/224505182251) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-06 · 주식투자</sup>
 지난 글에서는 실질 수익률이 0%인 예금보다 2%p, 4%p, 6%p 높은 수익률을 얻었을 때 은퇴자가 만들 수 있는 현금 흐름의 규모와 유지 기간이 어떻게 달라지는지 간단한 모델을 이용하여 살펴보았습니다.
 
+{% include /commons/ads/adsense.html %}
+
 ### [TIGER 미국3개지수액티브 1. 자산배분 ETF란 무엇일까?](https://m.blog.naver.com/onuri2005/224505164892) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-05 · 주식투자</sup>
 미래에셋자산운용이 2026년 12월 1일 상장한 TIGER 미국3개지수액티브(0273T0)는 S&P 500, 나스닥 100, 미국배당다우존스 지수에 4 : 4 : 2로 분산 투자하는 자산배분 ETF입니다.
 
 ### [개인이 가장 많이 산 국내 ETF TOP 7 + 주간 수익률 TOP 7 \| 2026년 11월 5주차 (+4주간)](https://m.blog.naver.com/onuri2005/224504325243) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-05 · 주간 ETF 시황</sup>
 2026년 11월 5주차 기준, 개인 투자자가 가장 많이 순매수한 국내 상장 ETF TOP 7을 정리했습니다. KRX 데이터를 기반으로 개인 누적 순매수 금액 기준으로 집계한 주간 ETF 순위입니다.
-
-{% include /commons/ads/adsense.html %}
 
 ### [\[신규 상장 ETF\] 1Q 200커버드콜액티브, 기대에 부합할까?](https://m.blog.naver.com/onuri2005/224504296269) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-04 · 주식투자</sup>
 하나자산운용이 2026년 12월 8일 1Q 200커버드콜액티브(A0281P0)를 신규 상장합니다. 액티브 커버드콜인 이 ETF는 자산운용사의 홍보나 투자자의 기대처럼 좋은 성과를 보일 수 있을까요?
@@ -171,12 +177,6 @@ ETF가 분배금을 지급하면 그만큼 분배락이 발생합니다. 또한 
 
 ### [커버드콜 vs 기초자산 거치식·적립식·인출식 투자 시 잔여 자산 차이 (26-11 업데이트)](https://m.blog.naver.com/onuri2005/224501574060) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-03 · 주식투자</sup>
 투자자의 관심도가 높은 주요 커버드콜과 기초자산을 대상으로, 거치식·적립식·인출식으로 투자했을 때의 잔여 자산 차이를 분석한 콘텐츠를 네프콘 채널 『데이터로 이해하는 투자』에 업데이트했습니다.
-
-### [ETF 거치식·적립식·인출식 투자 시뮬레이터 소개 \[26-11\]](https://m.blog.naver.com/onuri2005/224501476501) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-02 · 주식투자</sup>
-주요 ETF의 과거 데이터를 기반으로 거치식, 적립식, 인출식 등 다양한 투자 방식을 시뮬레이션하고, 수익률, 변동성, 최대 낙폭(MDD) 등 여러 지표를 함께 비교할 수 있는 구글 시트입니다.
-
-### [금융감독원 "커버드콜 ETF 투자자 유의사항" 보도자료, 실제 데이터로 살펴보기](https://m.blog.naver.com/onuri2005/224500062466) <sup style="font-weight: normal; font-size: 0.7em;">2026-12-01 · 주식투자</sup>
-금융감독원이 2026년 12월 1일 배포한 "커버드콜 ETF 관련 투자자 유의사항 안내" 보도자료를 소개하고, 이와 관련한 사항 위주로 커버드콜을 해설합니다. 보도자료는 총 다섯 페이지로 구성되어 있으며, 첫 페이지에는 다음과 같이 주요 내용이 정리되어 있습니다.
 
 
 
