@@ -1,4 +1,4 @@
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------- | -------: | ------: | --------------: | ------------: | ------------: |
-| [NVDW](/nvdw-vs-nvdy/) | <span style="color: cornflowerblue">-5.3<small>%</small></span> | 61.2<small>%</small> | -0.09 | -57.7<small>%</small> | -13.7<small>%</small> |
-| NVDY | <span style="color: cornflowerblue">-1.4<small>%</small></span> | 42.6<small>%</small> | -0.03 | -45.9<small>%</small> | -8.7<small>%</small> |
+| [NVDW](/nvdw-vs-nvdy/) | <span style="color: cornflowerblue">-6.1<small>%</small></span> | 61.1<small>%</small> | -0.10 | -57.7<small>%</small> | -13.8<small>%</small> |
+| NVDY | <span style="color: cornflowerblue">-2.0<small>%</small></span> | 42.5<small>%</small> | -0.05 | -45.9<small>%</small> | -8.8<small>%</small> |
