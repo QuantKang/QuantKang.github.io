@@ -1,4 +1,4 @@
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------- | -------: | ------: | --------------: | ------------: | ------------: |
-| [RDTE](/rdte-vs-iwm/) | <span style="color: tomato">12.9<small>%</small></span> | 18.6<small>%</small> | 0.69 | -24.3<small>%</small> | -4.7<small>%</small> |
-| IWM | <span style="color: tomato">12.7<small>%</small></span> | 20.9<small>%</small> | 0.61 | -27.5<small>%</small> | -5.9<small>%</small> |
+| [RDTE](/rdte-vs-iwm/) | <span style="color: tomato">12.1<small>%</small></span> | 18.6<small>%</small> | 0.65 | -24.3<small>%</small> | -4.7<small>%</small> |
+| IWM | <span style="color: tomato">11.9<small>%</small></span> | 20.9<small>%</small> | 0.57 | -27.5<small>%</small> | -5.9<small>%</small> |

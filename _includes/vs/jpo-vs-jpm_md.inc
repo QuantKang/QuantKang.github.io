@@ -1,4 +1,4 @@
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------- | -------: | ------: | --------------: | ------------: | ------------: |
-| [JPO](/jpo-vs-jpm/) | <span style="color: tomato">11.2<small>%</small></span> | 19.0<small>%</small> | 0.59 | -24.8<small>%</small> | -4.7<small>%</small> |
-| JPM | <span style="color: tomato">28.5<small>%</small></span> | 23.0<small>%</small> | 1.24 | -24.4<small>%</small> | -4.5<small>%</small> |
+| [JPO](/jpo-vs-jpm/) | <span style="color: tomato">11.0<small>%</small></span> | 19.0<small>%</small> | 0.58 | -24.8<small>%</small> | -4.7<small>%</small> |
+| JPM | <span style="color: tomato">28.1<small>%</small></span> | 22.9<small>%</small> | 1.22 | -24.4<small>%</small> | -4.5<small>%</small> |
