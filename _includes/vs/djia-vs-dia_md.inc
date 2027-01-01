@@ -1,4 +1,4 @@
 | **종목** | **CAGR** | **편차** | **샤프** | **MDD** | **AvDD** |
 | :------- | -------: | ------: | --------------: | ------------: | ------------: |
-| [DJIA](/djia-vs-dia/) | <span style="color: tomato">7.0<small>%</small></span> | 11.2<small>%</small> | 0.62 | -16.9<small>%</small> | -3.3<small>%</small> |
-| DIA | <span style="color: tomato">10.6<small>%</small></span> | 15.1<small>%</small> | 0.71 | -17.8<small>%</small> | -3.4<small>%</small> |
+| [DJIA](/djia-vs-dia/) | <span style="color: tomato">6.9<small>%</small></span> | 11.2<small>%</small> | 0.61 | -16.9<small>%</small> | -3.3<small>%</small> |
+| DIA | <span style="color: tomato">10.4<small>%</small></span> | 15.1<small>%</small> | 0.69 | -17.8<small>%</small> | -3.4<small>%</small> |
